@@ -1,0 +1,51 @@
+{"run": "lungs_unet16", "epoch": 1, "step": 1, "steps": 679, "loss": 0.7117788791656494, "seconds": 0.64}
+{"run": "lungs_unet16", "epoch": 1, "step": 100, "steps": 679, "loss": 0.3904521596431732, "seconds": 5.41}
+{"run": "lungs_unet16", "epoch": 1, "step": 200, "steps": 679, "loss": 0.2973236768692732, "seconds": 10.18}
+{"run": "lungs_unet16", "epoch": 1, "step": 300, "steps": 679, "loss": 0.23729890373845894, "seconds": 14.96}
+{"run": "lungs_unet16", "epoch": 1, "step": 400, "steps": 679, "loss": 0.19884499085135757, "seconds": 19.8}
+{"run": "lungs_unet16", "epoch": 1, "step": 500, "steps": 679, "loss": 0.17183254565298559, "seconds": 24.6}
+{"run": "lungs_unet16", "epoch": 1, "step": 600, "steps": 679, "loss": 0.15239465499917665, "seconds": 29.4}
+{"run": "lungs_unet16", "epoch": 1, "validation": {"n": 5416, "dice": 0.966917334699569, "iou": 0.9374878422618635, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.966917334699569, "positive_iou": 0.9374878422618635, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.04812536067831463}, "best": 0.966917334699569, "seconds": 40.05652589999954}
+{"run": "lungs_unet16", "epoch": 2, "step": 1, "steps": 679, "loss": 0.04552912712097168, "seconds": 0.05}
+{"run": "lungs_unet16", "epoch": 2, "step": 100, "steps": 679, "loss": 0.04861589778214693, "seconds": 4.67}
+{"run": "lungs_unet16", "epoch": 2, "step": 200, "steps": 679, "loss": 0.047227833904325965, "seconds": 9.32}
+{"run": "lungs_unet16", "epoch": 2, "step": 300, "steps": 679, "loss": 0.04571027722209692, "seconds": 14.01}
+{"run": "lungs_unet16", "epoch": 2, "step": 400, "steps": 679, "loss": 0.044406414618715646, "seconds": 18.73}
+{"run": "lungs_unet16", "epoch": 2, "step": 500, "steps": 679, "loss": 0.04377231381461024, "seconds": 23.46}
+{"run": "lungs_unet16", "epoch": 2, "step": 600, "steps": 679, "loss": 0.04303842072064678, "seconds": 28.21}
+{"run": "lungs_unet16", "epoch": 2, "validation": {"n": 5416, "dice": 0.9606215482679396, "iou": 0.9276622652307714, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9606215482679396, "positive_iou": 0.9276622652307714, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.048470598946778076}, "best": 0.966917334699569, "seconds": 78.69370530000015}
+{"run": "lungs_unet16", "epoch": 3, "step": 1, "steps": 679, "loss": 0.041861649602651596, "seconds": 0.05}
+{"run": "lungs_unet16", "epoch": 3, "step": 100, "steps": 679, "loss": 0.03944318860769272, "seconds": 4.7}
+{"run": "lungs_unet16", "epoch": 3, "step": 200, "steps": 679, "loss": 0.037953155376017095, "seconds": 9.39}
+{"run": "lungs_unet16", "epoch": 3, "step": 300, "steps": 679, "loss": 0.03765755604952574, "seconds": 14.09}
+{"run": "lungs_unet16", "epoch": 3, "step": 400, "steps": 679, "loss": 0.03725094235967845, "seconds": 18.76}
+{"run": "lungs_unet16", "epoch": 3, "step": 500, "steps": 679, "loss": 0.03701871652901172, "seconds": 23.45}
+{"run": "lungs_unet16", "epoch": 3, "step": 600, "steps": 679, "loss": 0.037067807509253425, "seconds": 28.1}
+{"run": "lungs_unet16", "epoch": 3, "validation": {"n": 5416, "dice": 0.9728137301694619, "iou": 0.9480108367652008, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9728137301694619, "positive_iou": 0.9480108367652008, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.03322042735290756}, "best": 0.9728137301694619, "seconds": 117.024084699995}
+{"run": "lungs_unet16", "epoch": 4, "step": 1, "steps": 679, "loss": 0.029399756342172623, "seconds": 0.05}
+{"run": "lungs_unet16", "epoch": 4, "step": 100, "steps": 679, "loss": 0.033832049071788786, "seconds": 4.67}
+{"run": "lungs_unet16", "epoch": 4, "step": 200, "steps": 679, "loss": 0.03385894729755819, "seconds": 9.44}
+{"run": "lungs_unet16", "epoch": 4, "step": 300, "steps": 679, "loss": 0.033663349809745946, "seconds": 14.18}
+{"run": "lungs_unet16", "epoch": 4, "step": 400, "steps": 679, "loss": 0.033843586333096025, "seconds": 18.86}
+{"run": "lungs_unet16", "epoch": 4, "step": 500, "steps": 679, "loss": 0.03367423326149583, "seconds": 23.6}
+{"run": "lungs_unet16", "epoch": 4, "step": 600, "steps": 679, "loss": 0.03377000143441061, "seconds": 28.33}
+{"run": "lungs_unet16", "epoch": 4, "validation": {"n": 5416, "dice": 0.9727212010804254, "iou": 0.9479550615202076, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9727212010804254, "positive_iou": 0.9479550615202076, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.033174399462593186}, "best": 0.9728137301694619, "seconds": 155.63598429999547}
+{"run": "lungs_unet16", "epoch": 5, "step": 1, "steps": 679, "loss": 0.02997346967458725, "seconds": 0.05}
+{"run": "lungs_unet16", "epoch": 5, "step": 100, "steps": 679, "loss": 0.03382055502384901, "seconds": 4.58}
+{"run": "lungs_unet16", "epoch": 5, "step": 200, "steps": 679, "loss": 0.03289504734799266, "seconds": 9.2}
+{"run": "lungs_unet16", "epoch": 5, "step": 300, "steps": 679, "loss": 0.032614063359797, "seconds": 13.87}
+{"run": "lungs_unet16", "epoch": 5, "step": 400, "steps": 679, "loss": 0.032347514005377886, "seconds": 18.58}
+{"run": "lungs_unet16", "epoch": 5, "step": 500, "steps": 679, "loss": 0.03233653867989778, "seconds": 23.2}
+{"run": "lungs_unet16", "epoch": 5, "step": 600, "steps": 679, "loss": 0.03213205287853877, "seconds": 27.84}
+{"run": "lungs_unet16", "epoch": 5, "validation": {"n": 5416, "dice": 0.9766752010406458, "iou": 0.9551532556526962, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9766752010406458, "positive_iou": 0.9551532556526962, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.028270694562007}, "best": 0.9766752010406458, "seconds": 193.47405409999192}
+{"run": "lungs_unet16", "epoch": 6, "step": 1, "steps": 679, "loss": 0.025411803275346756, "seconds": 0.05}
+{"run": "lungs_unet16", "epoch": 6, "step": 100, "steps": 679, "loss": 0.03112790985032916, "seconds": 4.39}
+{"run": "lungs_unet16", "epoch": 6, "step": 200, "steps": 679, "loss": 0.03058556156232953, "seconds": 8.52}
+{"run": "lungs_unet16", "epoch": 6, "step": 300, "steps": 679, "loss": 0.03065867322186629, "seconds": 12.63}
+{"run": "lungs_unet16", "epoch": 6, "step": 400, "steps": 679, "loss": 0.030628727641887964, "seconds": 16.77}
+{"run": "lungs_unet16", "epoch": 6, "step": 500, "steps": 679, "loss": 0.030664704084396362, "seconds": 20.85}
+{"run": "lungs_unet16", "epoch": 6, "step": 600, "steps": 679, "loss": 0.03070576653815806, "seconds": 24.95}
+{"run": "lungs_unet16", "epoch": 6, "validation": {"n": 5416, "dice": 0.9769366711050054, "iou": 0.9556441782009483, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9769366711050054, "positive_iou": 0.9556441782009483, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.027848607592251662}, "best": 0.9769366711050054, "seconds": 227.46890059999714}
+{"status": "complete", "epochs": 6, "best_metric": 0.9769366711050054, "best_epoch": 6, "best_sha256": "33d5bd8e0e85675dc9e2a3e4f336bdc3537e49b9403535f2c2df9ca3639bc84f", "last_sha256": "42c02e5b757c9c7bd98bcebb21eb12ee9d6ea3e2ff2f8a314b278093052f6263"}
+{"n": 5416, "dice": 0.9769366639331811, "iou": 0.955644164930077, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9769366639331811, "positive_iou": 0.955644164930077, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.027848608626748823, "split": "Val", "task": "lungs", "checkpoint_sha256": "33d5bd8e0e85675dc9e2a3e4f336bdc3537e49b9403535f2c2df9ca3639bc84f", "note": "Public partition; patient independence of legacy checkpoints is not established"}
+{"n": 6788, "dice": 0.9761536235781488, "iou": 0.9541251071673262, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9761536235781488, "positive_iou": 0.9541251071673262, "positive_count": 6788, "empty_reference_mean_predicted_pixels": null, "loss": 0.028732405168717234, "split": "Test", "task": "lungs", "checkpoint_sha256": "33d5bd8e0e85675dc9e2a3e4f336bdc3537e49b9403535f2c2df9ca3639bc84f", "note": "Public partition; patient independence of legacy checkpoints is not established"}

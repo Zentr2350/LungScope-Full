@@ -1,7 +1,7 @@
 .venv/
 __pycache__/
 .pytest_cache/
-logs/
+/logs/
 
 .venv-train/
 /models/classification_active.pt

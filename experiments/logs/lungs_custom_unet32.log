@@ -1,0 +1,51 @@
+{"run": "lungs_custom_unet32", "epoch": 1, "step": 1, "steps": 679, "loss": 0.8052442669868469, "seconds": 0.63}
+{"run": "lungs_custom_unet32", "epoch": 1, "step": 100, "steps": 679, "loss": 0.3566892339289188, "seconds": 8.84}
+{"run": "lungs_custom_unet32", "epoch": 1, "step": 200, "steps": 679, "loss": 0.2692112138867378, "seconds": 17.17}
+{"run": "lungs_custom_unet32", "epoch": 1, "step": 300, "steps": 679, "loss": 0.21559823162853717, "seconds": 25.59}
+{"run": "lungs_custom_unet32", "epoch": 1, "step": 400, "steps": 679, "loss": 0.1815196879953146, "seconds": 33.92}
+{"run": "lungs_custom_unet32", "epoch": 1, "step": 500, "steps": 679, "loss": 0.15702422402054073, "seconds": 42.8}
+{"run": "lungs_custom_unet32", "epoch": 1, "step": 600, "steps": 679, "loss": 0.13970301730558277, "seconds": 51.73}
+{"run": "lungs_custom_unet32", "epoch": 1, "validation": {"n": 5416, "dice": 0.9601261329971668, "iou": 0.9255304752470214, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9601261329971668, "positive_iou": 0.9255304752470214, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.05306874290989104}, "best": 0.9601261329971668, "seconds": 71.4836634999956}
+{"run": "lungs_custom_unet32", "epoch": 2, "step": 1, "steps": 679, "loss": 0.04616225138306618, "seconds": 0.08}
+{"run": "lungs_custom_unet32", "epoch": 2, "step": 100, "steps": 679, "loss": 0.04615310952067375, "seconds": 8.43}
+{"run": "lungs_custom_unet32", "epoch": 2, "step": 200, "steps": 679, "loss": 0.04564081929624081, "seconds": 16.73}
+{"run": "lungs_custom_unet32", "epoch": 2, "step": 300, "steps": 679, "loss": 0.044461283838997286, "seconds": 24.9}
+{"run": "lungs_custom_unet32", "epoch": 2, "step": 400, "steps": 679, "loss": 0.04326978865545243, "seconds": 33.12}
+{"run": "lungs_custom_unet32", "epoch": 2, "step": 500, "steps": 679, "loss": 0.04293055709823966, "seconds": 41.32}
+{"run": "lungs_custom_unet32", "epoch": 2, "step": 600, "steps": 679, "loss": 0.04233402352780104, "seconds": 49.53}
+{"run": "lungs_custom_unet32", "epoch": 2, "validation": {"n": 5416, "dice": 0.968767859398607, "iou": 0.9407988470192639, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.968767859398607, "positive_iou": 0.9407988470192639, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.038387545295048675}, "best": 0.968767859398607, "seconds": 141.43391930000507}
+{"run": "lungs_custom_unet32", "epoch": 3, "step": 1, "steps": 679, "loss": 0.03900112211704254, "seconds": 0.09}
+{"run": "lungs_custom_unet32", "epoch": 3, "step": 100, "steps": 679, "loss": 0.03758241357281804, "seconds": 8.24}
+{"run": "lungs_custom_unet32", "epoch": 3, "step": 200, "steps": 679, "loss": 0.037251028437167405, "seconds": 16.43}
+{"run": "lungs_custom_unet32", "epoch": 3, "step": 300, "steps": 679, "loss": 0.037342159369339545, "seconds": 24.69}
+{"run": "lungs_custom_unet32", "epoch": 3, "step": 400, "steps": 679, "loss": 0.037035973891615864, "seconds": 33.01}
+{"run": "lungs_custom_unet32", "epoch": 3, "step": 500, "steps": 679, "loss": 0.036807723313570025, "seconds": 41.17}
+{"run": "lungs_custom_unet32", "epoch": 3, "step": 600, "steps": 679, "loss": 0.036805843866119785, "seconds": 49.42}
+{"run": "lungs_custom_unet32", "epoch": 3, "validation": {"n": 5416, "dice": 0.972754384518152, "iou": 0.9479558438928877, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.972754384518152, "positive_iou": 0.9479558438928877, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.033293244389038495}, "best": 0.972754384518152, "seconds": 210.0048639000015}
+{"run": "lungs_custom_unet32", "epoch": 4, "step": 1, "steps": 679, "loss": 0.029596038162708282, "seconds": 0.08}
+{"run": "lungs_custom_unet32", "epoch": 4, "step": 100, "steps": 679, "loss": 0.033341550305485725, "seconds": 8.19}
+{"run": "lungs_custom_unet32", "epoch": 4, "step": 200, "steps": 679, "loss": 0.0335635397862643, "seconds": 16.35}
+{"run": "lungs_custom_unet32", "epoch": 4, "step": 300, "steps": 679, "loss": 0.03336872934674223, "seconds": 24.52}
+{"run": "lungs_custom_unet32", "epoch": 4, "step": 400, "steps": 679, "loss": 0.03352801224216819, "seconds": 32.77}
+{"run": "lungs_custom_unet32", "epoch": 4, "step": 500, "steps": 679, "loss": 0.033344364419579504, "seconds": 41.12}
+{"run": "lungs_custom_unet32", "epoch": 4, "step": 600, "steps": 679, "loss": 0.03339768842794001, "seconds": 49.27}
+{"run": "lungs_custom_unet32", "epoch": 4, "validation": {"n": 5416, "dice": 0.975365564492595, "iou": 0.9527655133848024, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.975365564492595, "positive_iou": 0.9527655133848024, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.029820546073126477}, "best": 0.975365564492595, "seconds": 278.19554460000654}
+{"run": "lungs_custom_unet32", "epoch": 5, "step": 1, "steps": 679, "loss": 0.028774859383702278, "seconds": 0.08}
+{"run": "lungs_custom_unet32", "epoch": 5, "step": 100, "steps": 679, "loss": 0.03256551411002875, "seconds": 8.17}
+{"run": "lungs_custom_unet32", "epoch": 5, "step": 200, "steps": 679, "loss": 0.03183616955764592, "seconds": 16.33}
+{"run": "lungs_custom_unet32", "epoch": 5, "step": 300, "steps": 679, "loss": 0.03163421805327137, "seconds": 24.52}
+{"run": "lungs_custom_unet32", "epoch": 5, "step": 400, "steps": 679, "loss": 0.03146559531800449, "seconds": 32.71}
+{"run": "lungs_custom_unet32", "epoch": 5, "step": 500, "steps": 679, "loss": 0.031539567675441506, "seconds": 40.88}
+{"run": "lungs_custom_unet32", "epoch": 5, "step": 600, "steps": 679, "loss": 0.03140643598511815, "seconds": 49.05}
+{"run": "lungs_custom_unet32", "epoch": 5, "validation": {"n": 5416, "dice": 0.9768578770527043, "iou": 0.955514963626569, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9768578770527043, "positive_iou": 0.955514963626569, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.02795397502093671}, "best": 0.9768578770527043, "seconds": 346.54605119999906}
+{"run": "lungs_custom_unet32", "epoch": 6, "step": 1, "steps": 679, "loss": 0.024605944752693176, "seconds": 0.09}
+{"run": "lungs_custom_unet32", "epoch": 6, "step": 100, "steps": 679, "loss": 0.030598869454115628, "seconds": 8.43}
+{"run": "lungs_custom_unet32", "epoch": 6, "step": 200, "steps": 679, "loss": 0.03002187630161643, "seconds": 16.59}
+{"run": "lungs_custom_unet32", "epoch": 6, "step": 300, "steps": 679, "loss": 0.030052618763099115, "seconds": 24.74}
+{"run": "lungs_custom_unet32", "epoch": 6, "step": 400, "steps": 679, "loss": 0.03000196043867618, "seconds": 32.91}
+{"run": "lungs_custom_unet32", "epoch": 6, "step": 500, "steps": 679, "loss": 0.029989873804152013, "seconds": 41.07}
+{"run": "lungs_custom_unet32", "epoch": 6, "step": 600, "steps": 679, "loss": 0.03001763825925688, "seconds": 49.27}
+{"run": "lungs_custom_unet32", "epoch": 6, "validation": {"n": 5416, "dice": 0.97737904992023, "iou": 0.9564678010515955, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.97737904992023, "positive_iou": 0.9564678010515955, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.0271689245914779}, "best": 0.97737904992023, "seconds": 414.83661980000034}
+{"status": "complete", "epochs": 6, "best_metric": 0.97737904992023, "best_epoch": 6, "best_sha256": "c7115789066cb25cc6bf249a282fa950fe382c11feb9cfd884d9854bd7cbaaa5", "last_sha256": "3ec211211a65c163091ea8e4e76a148938d6656e2216ea6b41bfdb2e51e6e979"}
+{"n": 5416, "dice": 0.9773790448493029, "iou": 0.9564677929156906, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9773790448493029, "positive_iou": 0.9564677929156906, "positive_count": 5416, "empty_reference_mean_predicted_pixels": null, "loss": 0.027168923953171144, "split": "Val", "task": "lungs", "checkpoint_sha256": "c7115789066cb25cc6bf249a282fa950fe382c11feb9cfd884d9854bd7cbaaa5", "note": "Public partition; patient independence of legacy checkpoints is not established"}
+{"n": 6788, "dice": 0.9766933217097877, "iou": 0.9551385978781797, "empty_reference_count": 0, "mask_threshold": 0.5, "positive_dice": 0.9766933217097877, "positive_iou": 0.9551385978781797, "positive_count": 6788, "empty_reference_mean_predicted_pixels": null, "loss": 0.027933897776556634, "split": "Test", "task": "lungs", "checkpoint_sha256": "c7115789066cb25cc6bf249a282fa950fe382c11feb9cfd884d9854bd7cbaaa5", "note": "Public partition; patient independence of legacy checkpoints is not established"}
