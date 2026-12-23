@@ -1,0 +1,21 @@
+{
+  "preprocessing_identical_to_original": true,
+  "classifier_logits_identical_to_original": true,
+  "cuda_same_class_as_cpu": true,
+  "cuda_inference": {
+    "model": "checkpoint_248.pt",
+    "schema_version": 2,
+    "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_0_img_1.png",
+    "class_index": 0,
+    "class_code": "Normal",
+    "class_name": "Без целевых патологий",
+    "elapsed_seconds": 1.16,
+    "device": "cuda",
+    "highlighted_area_percent": null,
+    "mask_threshold": 0.5,
+    "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+  },
+  "all_three_branches_and_export": true,
+  "gui_upload_analyze_clear_resize": true,
+  "gui_event_loop_ticks_during_analysis": 52
+}

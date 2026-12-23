@@ -1,0 +1,30 @@
+[
+  {
+    "python": "C:\\Users\\Mitya\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "preload": false,
+    "code": 1,
+    "output": "",
+    "error": "Traceback (most recent call last):\n  File \"<string>\", line 9, in run\n  File \"C:\\Users\\Mitya\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\torch\\__init__.py\", line 280, in <module>\n    _load_dll_libraries()\n  File \"C:\\Users\\Mitya\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\torch\\__init__.py\", line 263, in _load_dll_libraries\n    raise err\nOSError: [WinError 1114] Произошел сбой в программе инициализации библиотеки динамической компоновки (DLL). Error loading \"C:\\Users\\Mitya\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\torch\\lib\\c10.dll\" or one of its dependencies.\n"
+  },
+  {
+    "python": "C:\\Users\\Mitya\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "preload": true,
+    "code": 0,
+    "output": "TORCH_OK 2.10.0+cu128\n",
+    "error": ""
+  },
+  {
+    "python": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\.venv\\Scripts\\python.exe",
+    "preload": false,
+    "code": 1,
+    "output": "",
+    "error": "Traceback (most recent call last):\n  File \"<string>\", line 9, in run\n  File \"C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\.venv\\Lib\\site-packages\\torch\\__init__.py\", line 280, in <module>\n    _load_dll_libraries()\n  File \"C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\.venv\\Lib\\site-packages\\torch\\__init__.py\", line 263, in _load_dll_libraries\n    raise err\nOSError: [WinError 1114] Произошел сбой в программе инициализации библиотеки динамической компоновки (DLL). Error loading \"C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\.venv\\Lib\\site-packages\\torch\\lib\\c10.dll\" or one of its dependencies.\n"
+  },
+  {
+    "python": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\.venv\\Scripts\\python.exe",
+    "preload": true,
+    "code": 0,
+    "output": "TORCH_OK 2.10.0+cpu\n",
+    "error": ""
+  }
+]

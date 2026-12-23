@@ -1,0 +1,53 @@
+{
+  "n": 5416,
+  "correct": 5140,
+  "accuracy": 0.94903988183161,
+  "macro_f1": 0.9480866020785399,
+  "balanced_accuracy": 0.9477981711495506,
+  "precision": [
+    0.9484536082474226,
+    0.931656642974303,
+    0.9659442724458205
+  ],
+  "recall": [
+    0.9135514018691588,
+    0.9456159822419534,
+    0.9842271293375394
+  ],
+  "f1": [
+    0.9306753942279083,
+    0.9385844120077114,
+    0.975
+  ],
+  "matrix": [
+    [
+      1564,
+      117,
+      31
+    ],
+    [
+      63,
+      1704,
+      35
+    ],
+    [
+      22,
+      8,
+      1872
+    ]
+  ],
+  "class_order": [
+    "Normal",
+    "Non-COVID",
+    "COVID-19"
+  ],
+  "loss": 0.15497798926422854,
+  "split": "Val",
+  "task": "classification",
+  "checkpoint_sha256": "a9d2427b018dc3aa48a1da07793f3b0233bdd31a571ea4b2eeee9c360b523f87",
+  "config": {
+    "model": "original_classification",
+    "initialization": "provided checkpoint; original split indices unavailable"
+  },
+  "note": "Public partition; patient independence of legacy checkpoints is not established"
+}

@@ -1,0 +1,7 @@
+{
+  "counts": true,
+  "caches": true,
+  "archive_sha256": true,
+  "split_policy": true,
+  "excluded_duplicates": true
+}

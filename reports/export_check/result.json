@@ -1,0 +1,11 @@
+{
+  "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_0_img_1.png",
+  "class_index": 0,
+  "class_code": "Normal",
+  "class_name": "Без целевых патологий",
+  "elapsed_seconds": 0.602,
+  "device": "cpu",
+  "highlighted_area_percent": null,
+  "mask_threshold": 0.5,
+  "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+}

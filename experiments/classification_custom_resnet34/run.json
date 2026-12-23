@@ -1,0 +1,64 @@
+{
+  "task": "classification",
+  "model": "custom_resnet34",
+  "name": "classification_custom_resnet34",
+  "epochs": 8,
+  "batch_size": 64,
+  "lr": 0.001,
+  "seed": 42,
+  "workers": 0,
+  "device": "cuda",
+  "init": null,
+  "resume": false,
+  "no_amp": false,
+  "optimizer": "Adam",
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "weight_decay": 0,
+  "scheduler": "CosineAnnealingLR",
+  "min_lr": 1e-05,
+  "selection_metric": "macro_f1",
+  "input_size": 240,
+  "amp_dtype": "bfloat16",
+  "augmentations": "independent horizontal flips p=.5; common minibatch angle U(-10,10); mask nearest",
+  "validation_augmentation": false,
+  "checkpoint_selection": "largest Val metric; first epoch wins ties",
+  "dataset_metadata_sha256": "739a7fdaff13b6e85dba34baa704dc320ff72ad7cc2e09ad242667b1be9b4be3",
+  "code_sha256": {
+    "training\\data.py": "e7c8f53e5c0233ae534605036d6084feb0e00e0ce66e0bcf8e0fb84cfd52e4b4",
+    "training\\evaluate.py": "6c27f602e55f8eecd278fe219823f301f8dc1a05dc5d1ac338a80b775c903ec1",
+    "training\\metrics.py": "0bab8cecfc0e2e9e45530f7984f34958f560cd4d217edfcd57e4b4c05c126bcc",
+    "training\\models.py": "53d8fce6a9a1e6799b99b635f77915c4bf04d00d4d193bbcda38a1481bd64051",
+    "training\\prepare.py": "9d494b9cedb4d7a1a82cea785f87605d38f7f0d117a620934479853d37d1e0a7",
+    "training\\promote.py": "ad9057735683fff0e11f1c795ed7a41685a25ffdc1305bdb98e52e49372cef4d",
+    "training\\run_all.py": "1a89ed8e0386044b63921762379bdaa318397e4b509c349e1a74020c123f4944",
+    "training\\select.py": "953f9d99d9e3620bbd7b448de6ab25d549b01e622c433d271173b072c8a483a3",
+    "training\\train.py": "fec1586122a962fe658b264df32316ae92493407f2f967c1365da681dc930a3d",
+    "training\\__init__.py": "4b144f1b622e6eb72aef5742c6356853a431f4bfbe0310e5a5eece5648eedc62"
+  },
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "torch": "2.10.0+cu128",
+    "numpy": "2.3.5",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER"
+  },
+  "initialization": "random; no ImageNet weights",
+  "parameters": 21279939,
+  "train_samples": 21714,
+  "validation_samples": 5416,
+  "batches_per_epoch": 340,
+  "raw_class_counts": [
+    6849,
+    7657,
+    7208
+  ],
+  "class_weights": [
+    1.056796669960022,
+    0.9452788233757019,
+    1.004162073135376
+  ]
+}

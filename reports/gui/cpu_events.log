@@ -1,0 +1,57 @@
+2026-12-20 15:31:29,971 INFO Qt plugins: C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope\.venv\Lib\site-packages\PyQt5\Qt5\plugins
+2026-12-20 15:31:30,148 INFO Application initialized: python=C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope\.venv\Scripts\python.exe torch=2.10.0+cpu cuda=False
+2026-12-20 15:31:31,874 INFO Analysis completed: class=2 device=cpu seconds=1.124
+2026-12-20 15:31:32,050 ERROR Export failed
+Traceback (most recent call last):
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\lungscope\ui\window.py", line 211, in export_result
+    saved = self.result.export(target)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\lungscope\inference\engine.py", line 46, in export
+    Image.fromarray(pixels).save(path / (name + ".png"))
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\tools\nativecheck.py", line 76, in fail_second
+    if len(calls)==2:raise PermissionError('second PNG blocked')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: second PNG blocked
+2026-12-20 15:31:32,292 ERROR Read failed
+Traceback (most recent call last):
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\lungscope\ui\window.py", line 140, in load_image
+    preview = read_image(path)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\lungscope\inference\processing.py", line 8, in read_image
+    with Image.open(path) as image:
+         ^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope\.venv\Lib\site-packages\PIL\Image.py", line 3715, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file 'C:\\tmp\\tmp_nslt43d\\bad.png'
+2026-12-20 15:31:32,309 ERROR Read failed
+Traceback (most recent call last):
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\lungscope\ui\window.py", line 140, in load_image
+    preview = read_image(path)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\lungscope\inference\processing.py", line 10, in read_image
+    raise ValueError("Разрешены только файлы PNG, JPEG и BMP.")
+ValueError: Разрешены только файлы PNG, JPEG и BMP.
+2026-12-20 15:31:32,313 ERROR Read failed
+Traceback (most recent call last):
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\lungscope\ui\window.py", line 140, in load_image
+    preview = read_image(path)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\lungscope\inference\processing.py", line 10, in read_image
+    raise ValueError("Разрешены только файлы PNG, JPEG и BMP.")
+ValueError: Разрешены только файлы PNG, JPEG и BMP.
+2026-12-20 15:31:32,689 INFO Analysis completed: class=2 device=cpu seconds=0.356
+2026-12-20 15:31:32,695 ERROR Analysis failed
+Traceback (most recent call last):
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\lungscope\ui\window.py", line 31, in run
+    result = self.engine.analyze(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\AppData\Local\Programs\Python\Python311\Lib\unittest\mock.py", line 1124, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\AppData\Local\Programs\Python\Python311\Lib\unittest\mock.py", line 1128, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\AppData\Local\Programs\Python\Python311\Lib\unittest\mock.py", line 1183, in _execute_mock_call
+    raise effect
+RuntimeError: test analysis failure
+2026-12-20 15:31:32,966 INFO Analysis completed: class=2 device=cpu seconds=0.257

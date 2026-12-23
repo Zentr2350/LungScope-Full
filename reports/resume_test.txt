@@ -1,0 +1,16 @@
+..                                                                       [100%]
+============================== warnings summary ===============================
+tests/test_training.py: 96 warnings
+  C:\Users\Mitya\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\utils\data\_utils\pin_memory.py:57: DeprecationWarning: The argument 'device' of Tensor.pin_memory() is deprecated. Please do not pass this argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Memory.cpp:48.)
+    return data.pin_memory(device)
+
+tests/test_training.py: 96 warnings
+  C:\Users\Mitya\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\utils\data\_utils\pin_memory.py:57: DeprecationWarning: The argument 'device' of Tensor.is_pinned() is deprecated. Please do not pass this argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Memory.cpp:33.)
+    return data.pin_memory(device)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+2 passed, 192 warnings in 9.25s
+Exception ignored in: <function Console.__del__ at 0x000001FC386DCD60>
+Traceback (most recent call last):
+  File "C:\Users\Mitya\AppData\Roaming\Python\Python311\site-packages\pyreadline3\console\console.py", line 250, in __del__
+OSError: [WinError -1073741816] Windows Error 0xc0000008

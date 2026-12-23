@@ -1,0 +1,17 @@
+{
+  "reason": "one cross-task Test/Val copy removed before lesion training",
+  "excluded": {
+    "task": "lesions",
+    "index": "1514",
+    "split": "Val",
+    "class_name": "COVID-19",
+    "class_id": "2",
+    "file": "Infection Segmentation Data/Infection Segmentation Data/Val/COVID-19/images/covid_2473.png",
+    "mask": "Infection Segmentation Data/Infection Segmentation Data/Val/COVID-19/infection masks/covid_2473.png",
+    "pixels_sha256": "0c955bf9979f03e9f715ad6587da6b595a822d0884ba35fa82f491879bebaed7",
+    "image_sha256": "a39774ade40d61906d48a79a9357130e1da1dde57b53cedabbc2f8fae05c151b"
+  },
+  "lung_caches_unchanged": true,
+  "old_metadata_sha256": "739a7fdaff13b6e85dba34baa704dc320ff72ad7cc2e09ad242667b1be9b4be3",
+  "new_metadata_sha256": "b9147b3b4343c2e0eb7b52b90873e19683d450dfecf777aede9198c635d6f708"
+}

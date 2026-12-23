@@ -1,0 +1,74 @@
+{
+  "protocol": {
+    "version": 1,
+    "seed": 42,
+    "data": "COVID-QU-Ex v7, fixed SHA-256; official Train/Val/Test, decoded-pixel deduplication",
+    "baseline_policy": "All candidates of the same task start from random initialization with equal epochs, batch size, lr, optimizer, loss and augmentation; no pretrained ImageNet weights",
+    "fine_tuning_policy": "Additional, explicitly separate runs initialized from supplied custom models; these are not evidence that an architecture alone beats the fresh baselines",
+    "selection": "Best epoch and candidate selected by Val macro-F1 for classification, Val Dice for lungs, Val positive-reference Dice for lesions. Test never participates in selection.",
+    "promotion": "Compare the best candidate against the supplied checkpoint on Val; improvement must exceed 0.001 in primary metric, with no class recall drop > 0.01 for classification or positive/empty-mask regression > 0.005 / 1% image area for segmentation. Export and verify inference compatibility before using.",
+    "reporting": "One seed and finite training budget; report observations within this budget, without claims of universal architectural superiority. Report all Test results after selection is saved.",
+    "tasks": {
+      "classification": {
+        "models": [
+          "small_cnn",
+          "resnet18",
+          "custom_resnet34"
+        ],
+        "epochs": 8,
+        "batch_size": 64,
+        "lr": 0.001
+      },
+      "lungs": {
+        "models": [
+          "encoder_decoder16",
+          "unet16",
+          "custom_unet32"
+        ],
+        "epochs": 6,
+        "batch_size": 32,
+        "lr": 0.001
+      },
+      "lesions": {
+        "models": [
+          "encoder_decoder16",
+          "unet16",
+          "custom_unet32"
+        ],
+        "epochs": 12,
+        "batch_size": 32,
+        "lr": 0.001
+      }
+    },
+    "fine_tuning": [
+      {
+        "task": "classification",
+        "model": "custom_resnet34",
+        "name": "classification_custom_resnet34_finetune",
+        "init": "models/original/checkpoint_248.pt",
+        "epochs": 8,
+        "batch_size": 64,
+        "lr": 0.0001
+      },
+      {
+        "task": "lungs",
+        "model": "custom_unet32",
+        "name": "lungs_custom_unet32_finetune",
+        "init": "models/original/checkpointUnet_39.pt",
+        "epochs": 6,
+        "batch_size": 32,
+        "lr": 0.0001
+      },
+      {
+        "task": "lesions",
+        "model": "custom_unet32",
+        "name": "lesions_custom_unet32_finetune",
+        "init": "models/original/checkpointUnetCovid_49.pt",
+        "epochs": 12,
+        "batch_size": 32,
+        "lr": 0.0001
+      }
+    ]
+  },
+  "protocol_sha256": "89b7dda8b129cf72b90ba40aea34cf6a558ac0fdfc6718e25948117af4e47866"
+}

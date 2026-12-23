@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "scope": "Read-only inventory and static source analysis; no new model training or application tests. New documents only.",
+  "snapshot_files": 684,
+  "all_files_present_in_docx_catalogue": true,
+  "speech_words": 794,
+  "spoken_minutes_at_130_150_words_per_minute": [
+    5.293333333333333,
+    6.107692307692307
+  ],
+  "renderer": "Microsoft Word native PDF",
+  "outputs": {
+    "Архитектура_всей_папки_проекта": {
+      "pages": 47,
+      "docx_sha256": "df1bc0562612515c3273558cf1f51ac3845c61092957130250bdd1c0530d05ef",
+      "pdf_sha256": "065c8676c93c1eb5a30fb6e4d5833cffafce31e423c5fec33bf9d0cffb08efd1"
+    },
+    "Доклад_5–7_минут_проектирование": {
+      "pages": 3,
+      "docx_sha256": "52a73ae310cc7ef6facce9651a10e862aeb2de1ef013e2d291cf9818aff17f0a",
+      "pdf_sha256": "7e6920953d84bb760dbbe901c33c9fda54e7bfb7f1627e74bb4be92844b09ce6"
+    }
+  },
+  "visual_review": "All 47 architecture pages and all 3 final speech pages reviewed after Microsoft Word export."
+}

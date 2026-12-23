@@ -1,0 +1,1149 @@
+{
+  "candidates": {
+    "small_cnn": {
+      "parameters": 97779,
+      "output": [
+        1,
+        3
+      ],
+      "stages": {
+        "features": {
+          "input": [
+            1,
+            1,
+            240,
+            240
+          ],
+          "output": [
+            1,
+            128,
+            15,
+            15
+          ]
+        },
+        "pool": {
+          "input": [
+            1,
+            128,
+            15,
+            15
+          ],
+          "output": [
+            1,
+            128,
+            1,
+            1
+          ]
+        },
+        "dropout": {
+          "input": [
+            1,
+            128
+          ],
+          "output": [
+            1,
+            128
+          ]
+        },
+        "fc": {
+          "input": [
+            1,
+            128
+          ],
+          "output": [
+            1,
+            3
+          ]
+        }
+      }
+    },
+    "resnet18": {
+      "parameters": 11171779,
+      "output": [
+        1,
+        3
+      ],
+      "stages": {
+        "conv1": {
+          "input": [
+            1,
+            1,
+            240,
+            240
+          ],
+          "output": [
+            1,
+            64,
+            120,
+            120
+          ]
+        },
+        "bn1": {
+          "input": [
+            1,
+            64,
+            120,
+            120
+          ],
+          "output": [
+            1,
+            64,
+            120,
+            120
+          ]
+        },
+        "relu": {
+          "input": [
+            1,
+            64,
+            120,
+            120
+          ],
+          "output": [
+            1,
+            64,
+            120,
+            120
+          ]
+        },
+        "maxpool": {
+          "input": [
+            1,
+            64,
+            120,
+            120
+          ],
+          "output": [
+            1,
+            64,
+            60,
+            60
+          ]
+        },
+        "layer1": {
+          "input": [
+            1,
+            64,
+            60,
+            60
+          ],
+          "output": [
+            1,
+            64,
+            60,
+            60
+          ]
+        },
+        "layer2": {
+          "input": [
+            1,
+            64,
+            60,
+            60
+          ],
+          "output": [
+            1,
+            128,
+            30,
+            30
+          ]
+        },
+        "layer3": {
+          "input": [
+            1,
+            128,
+            30,
+            30
+          ],
+          "output": [
+            1,
+            256,
+            15,
+            15
+          ]
+        },
+        "layer4": {
+          "input": [
+            1,
+            256,
+            15,
+            15
+          ],
+          "output": [
+            1,
+            512,
+            8,
+            8
+          ]
+        },
+        "avgpool": {
+          "input": [
+            1,
+            512,
+            8,
+            8
+          ],
+          "output": [
+            1,
+            512,
+            1,
+            1
+          ]
+        },
+        "fc": {
+          "input": [
+            1,
+            512
+          ],
+          "output": [
+            1,
+            3
+          ]
+        }
+      }
+    },
+    "custom_resnet34": {
+      "parameters": 21279939,
+      "output": [
+        1,
+        3
+      ],
+      "stages": {
+        "conv1": {
+          "input": [
+            1,
+            1,
+            240,
+            240
+          ],
+          "output": [
+            1,
+            64,
+            120,
+            120
+          ]
+        },
+        "bn1": {
+          "input": [
+            1,
+            64,
+            120,
+            120
+          ],
+          "output": [
+            1,
+            64,
+            120,
+            120
+          ]
+        },
+        "relu": {
+          "input": [
+            1,
+            64,
+            120,
+            120
+          ],
+          "output": [
+            1,
+            64,
+            120,
+            120
+          ]
+        },
+        "maxpool": {
+          "input": [
+            1,
+            64,
+            120,
+            120
+          ],
+          "output": [
+            1,
+            64,
+            60,
+            60
+          ]
+        },
+        "layers.0": {
+          "input": [
+            1,
+            64,
+            60,
+            60
+          ],
+          "output": [
+            1,
+            64,
+            60,
+            60
+          ]
+        },
+        "layers.1": {
+          "input": [
+            1,
+            64,
+            60,
+            60
+          ],
+          "output": [
+            1,
+            128,
+            30,
+            30
+          ]
+        },
+        "layers.2": {
+          "input": [
+            1,
+            128,
+            30,
+            30
+          ],
+          "output": [
+            1,
+            256,
+            15,
+            15
+          ]
+        },
+        "layers.3": {
+          "input": [
+            1,
+            256,
+            15,
+            15
+          ],
+          "output": [
+            1,
+            512,
+            8,
+            8
+          ]
+        },
+        "layers": {
+          "input": [
+            1,
+            64,
+            60,
+            60
+          ],
+          "output": [
+            1,
+            512,
+            8,
+            8
+          ]
+        },
+        "avgpool": {
+          "input": [
+            1,
+            512,
+            8,
+            8
+          ],
+          "output": [
+            1,
+            512,
+            1,
+            1
+          ]
+        },
+        "flat": {
+          "input": [
+            1,
+            512,
+            1,
+            1
+          ],
+          "output": [
+            1,
+            512
+          ]
+        },
+        "fc_do": {
+          "input": [
+            1,
+            512
+          ],
+          "output": [
+            1,
+            512
+          ]
+        },
+        "fc": {
+          "input": [
+            1,
+            512
+          ],
+          "output": [
+            1,
+            3
+          ]
+        }
+      }
+    },
+    "encoder_decoder16": {
+      "parameters": 1746449,
+      "output": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "stages": {
+        "encoder.0": {
+          "input": [
+            1,
+            1,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            16,
+            256,
+            256
+          ]
+        },
+        "pool": {
+          "input": [
+            1,
+            128,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            128,
+            16,
+            16
+          ]
+        },
+        "encoder.1": {
+          "input": [
+            1,
+            16,
+            128,
+            128
+          ],
+          "output": [
+            1,
+            32,
+            128,
+            128
+          ]
+        },
+        "encoder.2": {
+          "input": [
+            1,
+            32,
+            64,
+            64
+          ],
+          "output": [
+            1,
+            64,
+            64,
+            64
+          ]
+        },
+        "encoder.3": {
+          "input": [
+            1,
+            64,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            128,
+            32,
+            32
+          ]
+        },
+        "bottleneck": {
+          "input": [
+            1,
+            128,
+            16,
+            16
+          ],
+          "output": [
+            1,
+            256,
+            16,
+            16
+          ]
+        },
+        "decoder.0": {
+          "input": [
+            1,
+            128,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            128,
+            32,
+            32
+          ]
+        },
+        "decoder.1": {
+          "input": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "output": [
+            1,
+            64,
+            64,
+            64
+          ]
+        },
+        "decoder.2": {
+          "input": [
+            1,
+            32,
+            128,
+            128
+          ],
+          "output": [
+            1,
+            32,
+            128,
+            128
+          ]
+        },
+        "decoder.3": {
+          "input": [
+            1,
+            16,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            16,
+            256,
+            256
+          ]
+        },
+        "output": {
+          "input": [
+            1,
+            16,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            1,
+            256,
+            256
+          ]
+        }
+      }
+    },
+    "unet16": {
+      "parameters": 1942289,
+      "output": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "stages": {
+        "encoder1": {
+          "input": [
+            1,
+            1,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            16,
+            256,
+            256
+          ]
+        },
+        "pool1": {
+          "input": [
+            1,
+            16,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            16,
+            128,
+            128
+          ]
+        },
+        "encoder2": {
+          "input": [
+            1,
+            16,
+            128,
+            128
+          ],
+          "output": [
+            1,
+            32,
+            128,
+            128
+          ]
+        },
+        "pool2": {
+          "input": [
+            1,
+            32,
+            128,
+            128
+          ],
+          "output": [
+            1,
+            32,
+            64,
+            64
+          ]
+        },
+        "encoder3": {
+          "input": [
+            1,
+            32,
+            64,
+            64
+          ],
+          "output": [
+            1,
+            64,
+            64,
+            64
+          ]
+        },
+        "pool3": {
+          "input": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "output": [
+            1,
+            64,
+            32,
+            32
+          ]
+        },
+        "encoder4": {
+          "input": [
+            1,
+            64,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            128,
+            32,
+            32
+          ]
+        },
+        "pool4": {
+          "input": [
+            1,
+            128,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            128,
+            16,
+            16
+          ]
+        },
+        "bottleneck": {
+          "input": [
+            1,
+            128,
+            16,
+            16
+          ],
+          "output": [
+            1,
+            256,
+            16,
+            16
+          ]
+        },
+        "upconv4": {
+          "input": [
+            1,
+            256,
+            16,
+            16
+          ],
+          "output": [
+            1,
+            128,
+            32,
+            32
+          ]
+        },
+        "decoder4": {
+          "input": [
+            1,
+            256,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            128,
+            32,
+            32
+          ]
+        },
+        "upconv3": {
+          "input": [
+            1,
+            128,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            64,
+            64,
+            64
+          ]
+        },
+        "decoder3": {
+          "input": [
+            1,
+            128,
+            64,
+            64
+          ],
+          "output": [
+            1,
+            64,
+            64,
+            64
+          ]
+        },
+        "upconv2": {
+          "input": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "output": [
+            1,
+            32,
+            128,
+            128
+          ]
+        },
+        "decoder2": {
+          "input": [
+            1,
+            64,
+            128,
+            128
+          ],
+          "output": [
+            1,
+            32,
+            128,
+            128
+          ]
+        },
+        "upconv1": {
+          "input": [
+            1,
+            32,
+            128,
+            128
+          ],
+          "output": [
+            1,
+            16,
+            256,
+            256
+          ]
+        },
+        "decoder1": {
+          "input": [
+            1,
+            32,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            16,
+            256,
+            256
+          ]
+        },
+        "conv": {
+          "input": [
+            1,
+            16,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            1,
+            256,
+            256
+          ]
+        }
+      }
+    },
+    "custom_unet32": {
+      "parameters": 7762465,
+      "output": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "stages": {
+        "encoder1": {
+          "input": [
+            1,
+            1,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            32,
+            256,
+            256
+          ]
+        },
+        "pool1": {
+          "input": [
+            1,
+            32,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            32,
+            128,
+            128
+          ]
+        },
+        "encoder2": {
+          "input": [
+            1,
+            32,
+            128,
+            128
+          ],
+          "output": [
+            1,
+            64,
+            128,
+            128
+          ]
+        },
+        "pool2": {
+          "input": [
+            1,
+            64,
+            128,
+            128
+          ],
+          "output": [
+            1,
+            64,
+            64,
+            64
+          ]
+        },
+        "encoder3": {
+          "input": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "output": [
+            1,
+            128,
+            64,
+            64
+          ]
+        },
+        "pool3": {
+          "input": [
+            1,
+            128,
+            64,
+            64
+          ],
+          "output": [
+            1,
+            128,
+            32,
+            32
+          ]
+        },
+        "encoder4": {
+          "input": [
+            1,
+            128,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            256,
+            32,
+            32
+          ]
+        },
+        "pool4": {
+          "input": [
+            1,
+            256,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            256,
+            16,
+            16
+          ]
+        },
+        "bottleneck": {
+          "input": [
+            1,
+            256,
+            16,
+            16
+          ],
+          "output": [
+            1,
+            512,
+            16,
+            16
+          ]
+        },
+        "upconv4": {
+          "input": [
+            1,
+            512,
+            16,
+            16
+          ],
+          "output": [
+            1,
+            256,
+            32,
+            32
+          ]
+        },
+        "decoder4": {
+          "input": [
+            1,
+            512,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            256,
+            32,
+            32
+          ]
+        },
+        "upconv3": {
+          "input": [
+            1,
+            256,
+            32,
+            32
+          ],
+          "output": [
+            1,
+            128,
+            64,
+            64
+          ]
+        },
+        "decoder3": {
+          "input": [
+            1,
+            256,
+            64,
+            64
+          ],
+          "output": [
+            1,
+            128,
+            64,
+            64
+          ]
+        },
+        "upconv2": {
+          "input": [
+            1,
+            128,
+            64,
+            64
+          ],
+          "output": [
+            1,
+            64,
+            128,
+            128
+          ]
+        },
+        "decoder2": {
+          "input": [
+            1,
+            128,
+            128,
+            128
+          ],
+          "output": [
+            1,
+            64,
+            128,
+            128
+          ]
+        },
+        "upconv1": {
+          "input": [
+            1,
+            64,
+            128,
+            128
+          ],
+          "output": [
+            1,
+            32,
+            256,
+            256
+          ]
+        },
+        "decoder1": {
+          "input": [
+            1,
+            64,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            32,
+            256,
+            256
+          ]
+        },
+        "conv": {
+          "input": [
+            1,
+            32,
+            256,
+            256
+          ],
+          "output": [
+            1,
+            1,
+            256,
+            256
+          ]
+        }
+      }
+    }
+  },
+  "diagrams": {
+    "08_network": "passed",
+    "13_unet": "passed"
+  },
+  "active": {
+    "classification": {
+      "parameters": 21279939,
+      "output": [
+        1,
+        3
+      ],
+      "model": {
+        "file": "classification_active.pt",
+        "sha256": "d3f788be310937764e05a0c81ab0b98bd81069cd19eef2bd4d20cbbf3ae55751",
+        "architecture": "original_classification",
+        "run": "original_classification",
+        "selected_on_val": "original_classification",
+        "release_gate_passed": true,
+        "source_checkpoint_sha256": "a9d2427b018dc3aa48a1da07793f3b0233bdd31a571ea4b2eeee9c360b523f87",
+        "export_max_abs_difference": 0.0,
+        "original_test_metric": 0.9518176450506438,
+        "candidate_test_metric": 0.9518176450506438,
+        "metric": "macro_f1"
+      }
+    },
+    "lungs": {
+      "parameters": 7762465,
+      "output": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "model": {
+        "file": "lungs_active.pt",
+        "sha256": "70b52e48dd227118cc102728101e5d53902a92a67e1e23555b475404124daa20",
+        "architecture": "original_lungs",
+        "run": "original_lungs",
+        "selected_on_val": "original_lungs",
+        "release_gate_passed": true,
+        "source_checkpoint_sha256": "abad7e5d819f4d208297322c5b2274e14e5da3e7c479c450fe483fa1622e23d0",
+        "export_max_abs_difference": 0.0,
+        "original_test_metric": 0.9829077123183566,
+        "candidate_test_metric": 0.9829077123183566,
+        "metric": "dice"
+      }
+    },
+    "lesions": {
+      "parameters": 7762465,
+      "output": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "model": {
+        "file": "lesions_active.pt",
+        "sha256": "aa64325c013e7e3b9c1f57674012389156d3b2c17b96e602d665a76937f2d735",
+        "architecture": "original_lesions",
+        "run": "original_lesions",
+        "selected_on_val": "original_lesions",
+        "release_gate_passed": true,
+        "source_checkpoint_sha256": "23db08d8d7c4bad414fe4dd511e44574335bc893d6b27c02f1b1f4bc6c233266",
+        "export_max_abs_difference": 0.0,
+        "original_test_metric": 0.8195037134250597,
+        "candidate_test_metric": 0.8195037134250597,
+        "metric": "positive_dice"
+      }
+    }
+  },
+  "status": "passed"
+}

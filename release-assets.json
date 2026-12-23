@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "repository": "Zentr2350/LungScope-Full",
+  "tag": "project-assets-v1",
+  "files": [
+    {
+      "path": "models/classification_active.pt",
+      "bytes": 85426879
+    },
+    {
+      "path": "models/lesions_active.pt",
+      "bytes": 31177985
+    },
+    {
+      "path": "models/lungs_active.pt",
+      "bytes": 31177985
+    },
+    {
+      "path": "data/processed/classifier_images.npy",
+      "bytes": 1953676928
+    },
+    {
+      "path": "data/processed/lesions_images.npy",
+      "bytes": 381681792
+    },
+    {
+      "path": "data/processed/lesions_masks.npy",
+      "bytes": 381681792
+    },
+    {
+      "path": "data/processed/lungs_images.npy",
+      "bytes": 2222850176
+    },
+    {
+      "path": "data/processed/lungs_masks.npy",
+      "bytes": 2222850176
+    },
+    {
+      "path": "data/raw/covidqu-v7.zip",
+      "bytes": 1236955718
+    },
+    {
+      "path": "data/raw/test.zip",
+      "bytes": 352630870
+    },
+    {
+      "path": "data/raw/legacy_dataset/test.zip",
+      "bytes": 352630870
+    },
+    {
+      "path": "data/raw/legacy_dataset/test_images.zip",
+      "bytes": 338497677
+    },
+    {
+      "path": "experiments/classification_custom_resnet34/best.pt",
+      "bytes": 255591082
+    },
+    {
+      "path": "experiments/classification_custom_resnet34/last.pt",
+      "bytes": 255591082
+    },
+    {
+      "path": "experiments/classification_custom_resnet34_confirm/best.pt",
+      "bytes": 255599530
+    },
+    {
+      "path": "experiments/classification_custom_resnet34_confirm/last.pt",
+      "bytes": 255600362
+    },
+    {
+      "path": "experiments/classification_custom_resnet34_finetune/best.pt",
+      "bytes": 255591210
+    },
+    {
+      "path": "experiments/classification_custom_resnet34_finetune/last.pt",
+      "bytes": 255591594
+    },
+    {
+      "path": "experiments/classification_resnet18/best.pt",
+      "bytes": 134202522
+    },
+    {
+      "path": "experiments/classification_resnet18/last.pt",
+      "bytes": 134202522
+    },
+    {
+      "path": "experiments/classification_resnet18_confirm/best.pt",
+      "bytes": 134208218
+    },
+    {
+      "path": "experiments/classification_resnet18_confirm/last.pt",
+      "bytes": 134211866
+    },
+    {
+      "path": "experiments/lesions_custom_unet32/best.pt",
+      "bytes": 93274576
+    },
+    {
+      "path": "experiments/lesions_custom_unet32/last.pt",
+      "bytes": 93275792
+    },
+    {
+      "path": "experiments/lesions_custom_unet32_finetune/best.pt",
+      "bytes": 93273808
+    },
+    {
+      "path": "experiments/lesions_custom_unet32_finetune/last.pt",
+      "bytes": 93276048
+    },
+    {
+      "path": "experiments/lesions_encoder_decoder16/best.pt",
+      "bytes": 21070224
+    },
+    {
+      "path": "experiments/lesions_encoder_decoder16/last.pt",
+      "bytes": 21071440
+    },
+    {
+      "path": "experiments/lesions_unet16/best.pt",
+      "bytes": 23421328
+    },
+    {
+      "path": "experiments/lesions_unet16/last.pt",
+      "bytes": 23421712
+    },
+    {
+      "path": "experiments/lungs_custom_unet32/best.pt",
+      "bytes": 93274256
+    },
+    {
+      "path": "experiments/lungs_custom_unet32/last.pt",
+      "bytes": 93274256
+    },
+    {
+      "path": "experiments/lungs_custom_unet32_finetune/best.pt",
+      "bytes": 93274704
+    },
+    {
+      "path": "experiments/lungs_custom_unet32_finetune/last.pt",
+      "bytes": 93274704
+    },
+    {
+      "path": "experiments/lungs_encoder_decoder16/best.pt",
+      "bytes": 21070096
+    },
+    {
+      "path": "experiments/lungs_encoder_decoder16/last.pt",
+      "bytes": 21070096
+    },
+    {
+      "path": "experiments/lungs_unet16/best.pt",
+      "bytes": 23420176
+    },
+    {
+      "path": "experiments/lungs_unet16/last.pt",
+      "bytes": 23420176
+    },
+    {
+      "path": "models/original/checkpointUnetCovid_49.pt",
+      "bytes": 31179798
+    },
+    {
+      "path": "models/original/checkpointUnet_39.pt",
+      "bytes": 31180054
+    },
+    {
+      "path": "models/original/checkpoint_248.pt",
+      "bytes": 255594154
+    },
+    {
+      "path": "tools/pandoc/pandoc.exe",
+      "bytes": 221493248
+    }
+  ],
+  "parts": [
+    {
+      "name": "large-files.zip.part000",
+      "bytes": 268435456,
+      "sha256": "fecce98c5e811667a3a601f0b4defab23b9d5edc59aa8c011b726b0beebec301"
+    },
+    {
+      "name": "large-files.zip.part001",
+      "bytes": 268435456,
+      "sha256": "77b3acd98e4142bd0b1aaf7429100f5df408472da1e968581bbc9ed76283827c"
+    },
+    {
+      "name": "large-files.zip.part002",
+      "bytes": 268435456,
+      "sha256": "5d824ac16c8a7f66e4749835e68c150c53b18faa58086f45a4532c5f0dfac179"
+    },
+    {
+      "name": "large-files.zip.part003",
+      "bytes": 268435456,
+      "sha256": "236bbfc50688d8db06aab60cb98c3f893a705e184c2bd25b3aff0896f3f586d6"
+    },
+    {
+      "name": "large-files.zip.part004",
+      "bytes": 268435456,
+      "sha256": "4952048de54e65013ef17cd7279501d0736a61554dfce4833950ee7d6ac56dda"
+    },
+    {
+      "name": "large-files.zip.part005",
+      "bytes": 268435456,
+      "sha256": "bd6114dd4cf68d50c6ba542d5aea54317b05b9bdb109389cf9baec11198483dd"
+    },
+    {
+      "name": "large-files.zip.part006",
+      "bytes": 268435456,
+      "sha256": "17071c46f6147c8ec23e91e62988a14fb23145e9d1951bd300d3cbefc10630e0"
+    },
+    {
+      "name": "large-files.zip.part007",
+      "bytes": 268435456,
+      "sha256": "358bfb1784011819940c646d235d4c75f6500487c65a26bf3c1d89f57ec4dcca"
+    },
+    {
+      "name": "large-files.zip.part008",
+      "bytes": 268435456,
+      "sha256": "dd49299f38460faa3af6daba6f0539fd2ad7d8878f92282a2c3c9f8cffc13250"
+    },
+    {
+      "name": "large-files.zip.part009",
+      "bytes": 268435456,
+      "sha256": "21f9075b9d43d28bb339e7968066c8badae0c5f80daf9f390a7be64b21eb2471"
+    },
+    {
+      "name": "large-files.zip.part010",
+      "bytes": 268435456,
+      "sha256": "f1b79ea7a548a5df8dafa5820c6de7391ccd44d9c820ef140082a152328b72cf"
+    },
+    {
+      "name": "large-files.zip.part011",
+      "bytes": 268435456,
+      "sha256": "f7d827b950097afea680a62c4154eccbb32dea214a314cef43d018fc6e29bf03"
+    },
+    {
+      "name": "large-files.zip.part012",
+      "bytes": 268435456,
+      "sha256": "dec4ce177cd6477834844f06eed3edc0997541d903285e97f23c401d2a106c75"
+    },
+    {
+      "name": "large-files.zip.part013",
+      "bytes": 268435456,
+      "sha256": "7599246d2bea5e82ed1f1b49632a5cb4230402afe772d5e7d33e983e8fe79acf"
+    },
+    {
+      "name": "large-files.zip.part014",
+      "bytes": 268435456,
+      "sha256": "c1ee6861eca277124319460b86e33e97f015ec6ab574730fd5cfa62d2aaa37be"
+    },
+    {
+      "name": "large-files.zip.part015",
+      "bytes": 268435456,
+      "sha256": "19b3a4f11c2cffbd59fdc2c009469544e712252899cbf4cfa6842382b097b9ad"
+    },
+    {
+      "name": "large-files.zip.part016",
+      "bytes": 268435456,
+      "sha256": "b43878937e5037e1d012f8b216aa3fabf49eb6edcc5e40e546e41d2cd644d4f7"
+    },
+    {
+      "name": "large-files.zip.part017",
+      "bytes": 268435456,
+      "sha256": "f452b25cf3c3e9d3fe95891c9849cbe2b14d446ea8cb8bcdc6c8ebbdaa3cdb6a"
+    },
+    {
+      "name": "large-files.zip.part018",
+      "bytes": 268435456,
+      "sha256": "61cfd1fd7c1a52e2f2e03eff42f950b953f3a7585026544d45974d10cc56ded9"
+    },
+    {
+      "name": "large-files.zip.part019",
+      "bytes": 268435456,
+      "sha256": "54784636acd4450ebebd665200b30e6c7918bb59208135e80394775c6701c3a3"
+    },
+    {
+      "name": "large-files.zip.part020",
+      "bytes": 268435456,
+      "sha256": "a0f27e07a1dfaa5a57c78de4a56f2eca45ecd9b6ada03f71a220e7b5cb7af7ba"
+    },
+    {
+      "name": "large-files.zip.part021",
+      "bytes": 268435456,
+      "sha256": "4c0631eec89cd4efe263d2cdcaf042416cc410f55b81c267b3781784ded18bfa"
+    },
+    {
+      "name": "large-files.zip.part022",
+      "bytes": 268435456,
+      "sha256": "c2aebd8687dc7e2e39bbfb783c68272e4ce1af3cdad8cda2cdf6261562debf5b"
+    },
+    {
+      "name": "large-files.zip.part023",
+      "bytes": 268435456,
+      "sha256": "ac8d726f3fc7658a7c42db13628657b2cc3a8cd4f34deae44b521df883719b53"
+    },
+    {
+      "name": "large-files.zip.part024",
+      "bytes": 268435456,
+      "sha256": "8fa41c7b13cb130173722616ee5efc8dec0382b5643f0835c3839d96dbc13ea4"
+    },
+    {
+      "name": "large-files.zip.part025",
+      "bytes": 268435456,
+      "sha256": "05b0414eb921abe400e2d1a7a6dc15607fe3912ce34a0a6231b75360d3419921"
+    },
+    {
+      "name": "large-files.zip.part026",
+      "bytes": 268435456,
+      "sha256": "e9510c13c0c4d8de3f4616d4c668a4b1b533893d8d58a740cfe1ba0d9e813e0e"
+    },
+    {
+      "name": "large-files.zip.part027",
+      "bytes": 268435456,
+      "sha256": "b1f5701b00dc6bd98066cc39b866c59c558c3d7ab625ed6c55a9578ab9aa35f8"
+    },
+    {
+      "name": "large-files.zip.part028",
+      "bytes": 268435456,
+      "sha256": "404dd20bdc6058cb9aa2883bc93ac86a0f0e6841283a63a3c1a7cb9804855041"
+    },
+    {
+      "name": "large-files.zip.part029",
+      "bytes": 268435456,
+      "sha256": "cd47c5818a0738ab1cb73626a683730567e2c104073e2958bbb92f445d691533"
+    },
+    {
+      "name": "large-files.zip.part030",
+      "bytes": 268435456,
+      "sha256": "ddcfc35717c2dd34b7622feb94b6f15a04708cdc873657b5a95fbb6e331f1ebb"
+    },
+    {
+      "name": "large-files.zip.part031",
+      "bytes": 268435456,
+      "sha256": "0324d9ecbfeb33f84973480c23ab07cae1c79342ef018e6653fe45c8804e7672"
+    },
+    {
+      "name": "large-files.zip.part032",
+      "bytes": 268435456,
+      "sha256": "a980d27eed7c7904340187d83656aef632df85a3147961caabc09bf3a9b78e87"
+    },
+    {
+      "name": "large-files.zip.part033",
+      "bytes": 132636700,
+      "sha256": "75152e2fb7583f1b1a675d3767ce4ae1bf35a71eeb49868e951a3de357bd1894"
+    }
+  ]
+}

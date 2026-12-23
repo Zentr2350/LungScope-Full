@@ -1,0 +1,11 @@
+{
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch": "2.10.0+cu128",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "opencv": "4.12.0",
+  "numpy": "2.3.5",
+  "pillow": "9.5.0",
+  "pyqt5": "5.15.11"
+}

@@ -1,0 +1,2 @@
+{"small_cnn": 97779, "resnet18": 11171779, "custom_resnet34": 21279939, "encoder_decoder16": 1746449, "unet16": 1942289, "custom_unet32": 7762465}
+Architecture and XML dimension checks passed

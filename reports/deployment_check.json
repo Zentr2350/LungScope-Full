@@ -1,0 +1,34 @@
+{
+  "device": "cuda",
+  "tasks": {
+    "classification": {
+      "n": 6788,
+      "difference_from_checkpoint": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0
+      },
+      "active_sha256": "d3f788be310937764e05a0c81ab0b98bd81069cd19eef2bd4d20cbbf3ae55751"
+    },
+    "lungs": {
+      "n": 6788,
+      "difference_from_checkpoint": {
+        "dice": 0.0,
+        "iou": 0.0,
+        "positive_dice": 0.0,
+        "positive_iou": 0.0
+      },
+      "active_sha256": "70b52e48dd227118cc102728101e5d53902a92a67e1e23555b475404124daa20"
+    },
+    "lesions": {
+      "n": 1166,
+      "difference_from_checkpoint": {
+        "dice": 0.0,
+        "iou": 0.0,
+        "positive_dice": 0.0,
+        "positive_iou": 0.0
+      },
+      "active_sha256": "aa64325c013e7e3b9c1f57674012389156d3b2c17b96e602d665a76937f2d735"
+    }
+  },
+  "status": "passed"
+}

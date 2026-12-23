@@ -1,0 +1,20 @@
+{
+  "n": 6788,
+  "dice": 0.9829077123183566,
+  "iou": 0.9666759604421205,
+  "empty_reference_count": 0,
+  "mask_threshold": 0.5,
+  "positive_dice": 0.9829077123183566,
+  "positive_iou": 0.9666759604421205,
+  "positive_count": 6788,
+  "empty_reference_mean_predicted_pixels": null,
+  "loss": 0.05767619505889042,
+  "split": "Test",
+  "task": "lungs",
+  "checkpoint_sha256": "abad7e5d819f4d208297322c5b2274e14e5da3e7c479c450fe483fa1622e23d0",
+  "config": {
+    "model": "original_lungs",
+    "initialization": "provided checkpoint; original split indices unavailable"
+  },
+  "note": "Public partition; patient independence of legacy checkpoints is not established"
+}

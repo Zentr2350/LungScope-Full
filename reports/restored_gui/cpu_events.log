@@ -1,0 +1,57 @@
+2026-12-20 15:32:58,650 INFO Qt plugins: C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope\.venv\Lib\site-packages\PyQt5\Qt5\plugins
+2026-12-20 15:32:58,702 INFO Application initialized: python=C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope\.venv\Scripts\python.exe torch=2.10.0+cpu cuda=False
+2026-12-20 15:33:00,005 INFO Analysis completed: class=2 device=cpu seconds=0.814
+2026-12-20 15:33:00,181 ERROR Export failed
+Traceback (most recent call last):
+  File "C:\tmp\LungScope_restore_ro4vjg7e\runtime\lungscope\ui\window.py", line 211, in export_result
+    saved = self.result.export(target)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\tmp\LungScope_restore_ro4vjg7e\runtime\lungscope\inference\engine.py", line 46, in export
+    Image.fromarray(pixels).save(path / (name + ".png"))
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\tools\nativecheck.py", line 76, in fail_second
+    if len(calls)==2:raise PermissionError('second PNG blocked')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: second PNG blocked
+2026-12-20 15:33:00,255 ERROR Read failed
+Traceback (most recent call last):
+  File "C:\tmp\LungScope_restore_ro4vjg7e\runtime\lungscope\ui\window.py", line 140, in load_image
+    preview = read_image(path)
+              ^^^^^^^^^^^^^^^^
+  File "C:\tmp\LungScope_restore_ro4vjg7e\runtime\lungscope\inference\processing.py", line 8, in read_image
+    with Image.open(path) as image:
+         ^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope\.venv\Lib\site-packages\PIL\Image.py", line 3715, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file 'C:\\tmp\\tmpb5q8ifld\\bad.png'
+2026-12-20 15:33:00,258 ERROR Read failed
+Traceback (most recent call last):
+  File "C:\tmp\LungScope_restore_ro4vjg7e\runtime\lungscope\ui\window.py", line 140, in load_image
+    preview = read_image(path)
+              ^^^^^^^^^^^^^^^^
+  File "C:\tmp\LungScope_restore_ro4vjg7e\runtime\lungscope\inference\processing.py", line 10, in read_image
+    raise ValueError("Разрешены только файлы PNG, JPEG и BMP.")
+ValueError: Разрешены только файлы PNG, JPEG и BMP.
+2026-12-20 15:33:00,260 ERROR Read failed
+Traceback (most recent call last):
+  File "C:\tmp\LungScope_restore_ro4vjg7e\runtime\lungscope\ui\window.py", line 140, in load_image
+    preview = read_image(path)
+              ^^^^^^^^^^^^^^^^
+  File "C:\tmp\LungScope_restore_ro4vjg7e\runtime\lungscope\inference\processing.py", line 10, in read_image
+    raise ValueError("Разрешены только файлы PNG, JPEG и BMP.")
+ValueError: Разрешены только файлы PNG, JPEG и BMP.
+2026-12-20 15:33:00,619 INFO Analysis completed: class=2 device=cpu seconds=0.350
+2026-12-20 15:33:00,627 ERROR Analysis failed
+Traceback (most recent call last):
+  File "C:\tmp\LungScope_restore_ro4vjg7e\runtime\lungscope\ui\window.py", line 31, in run
+    result = self.engine.analyze(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\AppData\Local\Programs\Python\Python311\Lib\unittest\mock.py", line 1124, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\AppData\Local\Programs\Python\Python311\Lib\unittest\mock.py", line 1128, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\AppData\Local\Programs\Python\Python311\Lib\unittest\mock.py", line 1183, in _execute_mock_call
+    raise effect
+RuntimeError: test analysis failure
+2026-12-20 15:33:00,877 INFO Analysis completed: class=2 device=cpu seconds=0.241

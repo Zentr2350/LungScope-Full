@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "base": "user-edited DOCX, preserved in work/user_revision_22",
+  "changed_pages_vs_user_docx": [
+    19,
+    20,
+    21,
+    29
+  ],
+  "other_59_pages_pixel_identical": true,
+  "text_changes": 2,
+  "image_changes": 1,
+  "user_changes_preserved": true,
+  "embedded_tz_10_pages_unchanged": true,
+  "pages": 63
+}

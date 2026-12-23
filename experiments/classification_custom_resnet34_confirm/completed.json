@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "epochs": 32,
+  "best_metric": 0.9263580743723473,
+  "best_epoch": 30,
+  "best_sha256": "cae29b930ecf25bf557deb88245d6364c11dd658f15aa2be3e506c7a24f792cd",
+  "last_sha256": "86f012a6108037c066d85f217848ddc37cdf102a18eda089900182e86286b021"
+}

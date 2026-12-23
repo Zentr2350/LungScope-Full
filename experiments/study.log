@@ -1,0 +1,41 @@
+RUN -m training.train --task classification --model small_cnn --name classification_small_cnn --epochs 8 --batch-size 64 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name classification_small_cnn --split Val --device cuda
+RUN -m training.train --task classification --model resnet18 --name classification_resnet18 --epochs 8 --batch-size 64 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name classification_resnet18 --split Val --device cuda
+RUN -m training.train --task classification --model custom_resnet34 --name classification_custom_resnet34 --epochs 8 --batch-size 64 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name classification_custom_resnet34 --split Val --device cuda
+RUN -m training.train --task lungs --model encoder_decoder16 --name lungs_encoder_decoder16 --epochs 6 --batch-size 32 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name lungs_encoder_decoder16 --split Val --device cuda
+RUN -m training.train --task lungs --model unet16 --name lungs_unet16 --epochs 6 --batch-size 32 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name lungs_unet16 --split Val --device cuda
+RUN -m training.train --task lungs --model custom_unet32 --name lungs_custom_unet32 --epochs 6 --batch-size 32 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name lungs_custom_unet32 --split Val --device cuda
+RUN -m training.train --task lesions --model encoder_decoder16 --name lesions_encoder_decoder16 --epochs 12 --batch-size 32 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name lesions_encoder_decoder16 --split Val --device cuda
+RUN -m training.train --task lesions --model unet16 --name lesions_unet16 --epochs 12 --batch-size 32 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name lesions_unet16 --split Val --device cuda
+RUN -m training.train --task lesions --model custom_unet32 --name lesions_custom_unet32 --epochs 12 --batch-size 32 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name lesions_custom_unet32 --split Val --device cuda
+RUN -m training.train --task classification --model custom_resnet34 --name classification_custom_resnet34_finetune --epochs 8 --batch-size 64 --lr 0.0001 --seed 42 --device cuda --init models/original/checkpoint_248.pt
+RUN -m training.evaluate --name classification_custom_resnet34_finetune --split Val --device cuda
+RUN -m training.train --task lungs --model custom_unet32 --name lungs_custom_unet32_finetune --epochs 6 --batch-size 32 --lr 0.0001 --seed 42 --device cuda --init models/original/checkpointUnet_39.pt
+RUN -m training.evaluate --name lungs_custom_unet32_finetune --split Val --device cuda
+RUN -m training.train --task lesions --model custom_unet32 --name lesions_custom_unet32_finetune --epochs 12 --batch-size 32 --lr 0.0001 --seed 42 --device cuda --init models/original/checkpointUnetCovid_49.pt
+RUN -m training.evaluate --name lesions_custom_unet32_finetune --split Val --device cuda
+RUN -m training.evaluate --name original_classification --original-task classification --split Val --device cuda
+RUN -m training.evaluate --name original_lungs --original-task lungs --split Val --device cuda
+RUN -m training.evaluate --name original_lesions --original-task lesions --split Val --device cuda
+RUN -m training.select
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\training\run_all.py", line 67, in <module>
+    
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\training\run_all.py", line 52, in run
+    from .complete_study import complete
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mitya\Documents\Codex\2026-11-18\new-chat-2\outputs\LungScope_Full\training\run_all.py", line 14, in command
+    subprocess.run([sys.executable, '-u', '-X', 'utf8', *args], cwd=ROOT, stdout=f, stderr=subprocess.STDOUT, check=True)
+  File "C:\Users\Mitya\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\Mitya\\AppData\\Local\\Programs\\Python\\Python311\\python.exe', '-u', '-X', 'utf8', '-m', 'training.select']' returned non-zero exit status 1.

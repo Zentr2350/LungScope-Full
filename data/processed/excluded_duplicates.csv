@@ -1,0 +1,5 @@
+task,file,kept,reason
+lungs,Lung Segmentation Data/Lung Segmentation Data/Val/COVID-19/images/covid_2473.png,Lung Segmentation Data/Lung Segmentation Data/Test/COVID-19/images/covid_978.png,identical_decoded_pixels
+lungs,Lung Segmentation Data/Lung Segmentation Data/Train/COVID-19/images/covid_686.png,Lung Segmentation Data/Lung Segmentation Data/Test/COVID-19/images/covid_3155.png,identical_decoded_pixels
+lesions,Infection Segmentation Data/Infection Segmentation Data/Train/COVID-19/images/covid_686.png,Infection Segmentation Data/Infection Segmentation Data/Test/COVID-19/images/covid_3155.png,identical_decoded_pixels
+lesions,Infection Segmentation Data/Infection Segmentation Data/Val/COVID-19/images/covid_2473.png,Lung Segmentation Data/Lung Segmentation Data/Test/COVID-19/images/covid_978.png,global_partition_priority

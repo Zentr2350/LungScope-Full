@@ -1,0 +1,8 @@
+{
+  "startup_from_other_directory": true,
+  "visible_window": true,
+  "clean_close_exit_code": 0,
+  "title": [
+    "LungScope — анализ рентгеновских снимков"
+  ]
+}

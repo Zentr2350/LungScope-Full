@@ -1,0 +1,14 @@
+{
+  "counts": true,
+  "caches": true,
+  "archive_sha256": true,
+  "split_policy": true,
+  "excluded_duplicates": true,
+  "environment": {
+    "python": "3.11.4",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.2.6",
+    "pillow": "12.3.0",
+    "opencv": "4.12.0"
+  }
+}

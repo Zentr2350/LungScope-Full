@@ -1,0 +1,14 @@
+{
+  "checkpointUnetCovid_49.pt": {
+    "sha256": "23db08d8d7c4bad414fe4dd511e44574335bc893d6b27c02f1b1f4bc6c233266",
+    "bytes": 31179798
+  },
+  "checkpointUnet_39.pt": {
+    "sha256": "abad7e5d819f4d208297322c5b2274e14e5da3e7c479c450fe483fa1622e23d0",
+    "bytes": 31180054
+  },
+  "checkpoint_248.pt": {
+    "sha256": "a9d2427b018dc3aa48a1da07793f3b0233bdd31a571ea4b2eeee9c360b523f87",
+    "bytes": 255594154
+  }
+}

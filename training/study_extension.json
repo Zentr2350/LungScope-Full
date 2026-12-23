@@ -1,0 +1,12 @@
+{
+  "stage": "equal 32-epoch classifier comparison after an 8-epoch Val-only pilot",
+  "reason": "A short budget may disadvantage the deeper ResNet-34. Compare all classifier architectures again under one longer budget, from random initialization, before disclosing Test results.",
+  "seed": 42,
+  "selection": "The 32-epoch runs replace the 8-epoch pilots in classifier candidate ranking; fine-tuning remains separate. Pilot results are retained.",
+  "declared_before_test_evaluation": true,
+  "runs": [
+    {"task": "classification", "model": "small_cnn", "name": "classification_small_cnn_confirm", "epochs": 32, "batch_size": 64, "lr": 0.001},
+    {"task": "classification", "model": "resnet18", "name": "classification_resnet18_confirm", "epochs": 32, "batch_size": 64, "lr": 0.001},
+    {"task": "classification", "model": "custom_resnet34", "name": "classification_custom_resnet34_confirm", "epochs": 32, "batch_size": 64, "lr": 0.001}
+  ]
+}

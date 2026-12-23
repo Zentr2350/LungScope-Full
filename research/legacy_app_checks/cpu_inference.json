@@ -1,0 +1,68 @@
+[
+  {
+    "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_0_img_0.png",
+    "class_index": 2,
+    "class_code": "COVID-19",
+    "class_name": "COVID-19",
+    "elapsed_seconds": 0.781,
+    "device": "cpu",
+    "highlighted_area_percent": 14.53,
+    "mask_threshold": 0.5,
+    "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+  },
+  {
+    "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_0_img_1.png",
+    "class_index": 0,
+    "class_code": "Normal",
+    "class_name": "Без целевых патологий",
+    "elapsed_seconds": 0.183,
+    "device": "cpu",
+    "highlighted_area_percent": null,
+    "mask_threshold": 0.5,
+    "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+  },
+  {
+    "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_1_img_20.png",
+    "class_index": 2,
+    "class_code": "COVID-19",
+    "class_name": "COVID-19",
+    "elapsed_seconds": 0.277,
+    "device": "cpu",
+    "highlighted_area_percent": 20.16,
+    "mask_threshold": 0.5,
+    "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+  },
+  {
+    "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_1_img_7.png",
+    "class_index": 2,
+    "class_code": "COVID-19",
+    "class_name": "COVID-19",
+    "elapsed_seconds": 0.244,
+    "device": "cpu",
+    "highlighted_area_percent": 4.56,
+    "mask_threshold": 0.5,
+    "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+  },
+  {
+    "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_2_img_12.png",
+    "class_index": 1,
+    "class_code": "Non-COVID",
+    "class_name": "Пневмония · Non-COVID",
+    "elapsed_seconds": 0.142,
+    "device": "cpu",
+    "highlighted_area_percent": null,
+    "mask_threshold": 0.5,
+    "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+  },
+  {
+    "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_2_img_3.png",
+    "class_index": 1,
+    "class_code": "Non-COVID",
+    "class_name": "Пневмония · Non-COVID",
+    "elapsed_seconds": 0.144,
+    "device": "cpu",
+    "highlighted_area_percent": null,
+    "mask_threshold": 0.5,
+    "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+  }
+]

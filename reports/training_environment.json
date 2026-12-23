@@ -1,0 +1,19 @@
+{
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "torch": "2.10.0+cu128",
+  "numpy": "2.3.5",
+  "pillow": "9.5.0",
+  "opencv_runtime": "4.12.0",
+  "opencv_module": "C:\\Users\\Mitya\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\cv2\\__init__.py",
+  "distributions": {
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "numpy": "2.3.5",
+    "Pillow": "9.5.0",
+    "opencv-python": "4.10.0.84",
+    "opencv-python-headless": "4.12.0.88",
+    "PyQt5": "5.15.11",
+    "PyQt5-Qt5": "5.15.2",
+    "pytest": "8.4.2"
+  }
+}

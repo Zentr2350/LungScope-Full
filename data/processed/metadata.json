@@ -1,0 +1,62 @@
+{
+  "archive_sha256": "2a91b372cdd104d05d472f79dc446dc9bb7e3ccc26f513cf971f64cabc151333",
+  "class_order": [
+    "Normal",
+    "Non-COVID",
+    "COVID-19"
+  ],
+  "split_policy": "official partitions; exact decoded-pixel deduplication across both tasks; Test > Val > Train",
+  "patient_grouping": "not available in published archive",
+  "counts": {
+    "lungs": {
+      "Train": {
+        "COVID-19": 7657,
+        "Non-COVID": 7208,
+        "Normal": 6849
+      },
+      "Val": {
+        "COVID-19": 1902,
+        "Non-COVID": 1802,
+        "Normal": 1712
+      },
+      "Test": {
+        "COVID-19": 2395,
+        "Non-COVID": 2253,
+        "Normal": 2140
+      }
+    },
+    "lesions": {
+      "Train": {
+        "COVID-19": 1863,
+        "Non-COVID": 932,
+        "Normal": 932
+      },
+      "Val": {
+        "COVID-19": 465,
+        "Non-COVID": 233,
+        "Normal": 233
+      },
+      "Test": {
+        "COVID-19": 583,
+        "Non-COVID": 292,
+        "Normal": 291
+      }
+    }
+  },
+  "excluded_duplicates": 4,
+  "caches": {
+    "classifier_images.npy": "0beeed998691dccb840a77c8470e7c48111faf0dc7e4dd9d7490d660dbd4035a",
+    "lesions_images.npy": "5a6248223be3e1baa251a4aebd3568243fb437a3b053b616297f587ae6e09383",
+    "lesions_labels.npy": "5300fa3a79271b05b6deabe0e9963b26430b081e5520d6db27b07764946692dd",
+    "lesions_masks.npy": "2dd4d9911b4ce403d452dacb79a3ee5fa7e151e468a8e2939aca1ddc6f122322",
+    "lesions_test_indices.npy": "cda573f852ca45941c70a6bd19b64881b9ca1885773ff2def2d89bf39203da4f",
+    "lesions_train_indices.npy": "98f0c4b845e1bac7244fafe144e3f2c16906e8f7e899b67bfacdab50428f1e57",
+    "lesions_val_indices.npy": "cdf80eae472d4fe10d4cbd356cd70f1f3f15651d95be35b65a8a3b2fcada886e",
+    "lungs_images.npy": "5545c0695e0e1d90b321b0133e52e3eda188aeb423eec3b675fe7cbceec30eae",
+    "lungs_labels.npy": "fbbec9da5688012ba47819116c65028bffb397c958391fe4a78d02da52a8a3f6",
+    "lungs_masks.npy": "725f6a3fc3a640b9c555965c617d4207270e13ab21df5d1d3516fdf6bd5f672f",
+    "lungs_test_indices.npy": "a8a6aa31f30fb4eadb6d1f35b4ca5f5e63d2b397eda86d19f5da7815250777e7",
+    "lungs_train_indices.npy": "c5fb0bdeb2e43db8c4c7787909ce422f708a7b96fe54e1f958e3fa52b775db2b",
+    "lungs_val_indices.npy": "8d2481ce53905b1b3fc6deb383103e2e5873edaa19079b63720288292fdbe8f2"
+  }
+}

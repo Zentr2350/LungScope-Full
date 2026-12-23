@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "template_sha256": "4b2639a75117e6bfd15a1f43804b6cf6321e29f881c4447625dcb56b24c4d876",
+  "tz_sha256": "85836d8964a77432a638a1f1135d4cc6b8dbb45bd8f95b1b222c073ee39eb9d9",
+  "source_styles_matched": [
+    "Body Text Indent",
+    "Heading 1",
+    "Heading 2",
+    "List Paragraph",
+    "Normal",
+    "Table Text",
+    "Норм. с кр. строкой",
+    "Стиль Маркированный список + 12 пт после: 3 пт междустрочный  мн..."
+  ],
+  "major_sections": 8,
+  "table_header_rows": 2,
+  "development_stages": 10,
+  "yellow_highlight": false,
+  "integrations": {
+    "Word": {
+      "start_page": 32,
+      "pages": 10,
+      "text_identical": true,
+      "layout_check": "pixel-identical at 1.5x"
+    },
+    "TeX": {
+      "start_page": 31,
+      "pages": 10,
+      "text_identical": true,
+      "layout_check": "all character bounds within 0.1 pt"
+    }
+  },
+  "renderer": "Microsoft Word native PDF; TeX rendered with Tectonic",
+  "exceptions": "Explicit earlier user edits: no administrator, section 7 one sentence, 5.4.2 generic, 5.4.3 fixed wording, code appendix В; sanitary reference from corrected input.",
+  "scope": "Original strict-template edition. Later user-edited DOCX is the baseline for the figure-7 revision.",
+  "subsequent_revision_check": "revision_figure7_prospects_verification.json: all 10 embedded TZ pages unchanged relative to user-edited DOCX"
+}

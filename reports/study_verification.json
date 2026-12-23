@@ -1,0 +1,98 @@
+{
+  "cache_hashes_verified": 13,
+  "cross_task_partitions_disjoint": true,
+  "runs": {
+    "classification_small_cnn": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "classification_resnet18": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "classification_custom_resnet34": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "lungs_encoder_decoder16": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "lungs_unet16": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "lungs_custom_unet32": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "lesions_encoder_decoder16": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "lesions_unet16": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "lesions_custom_unet32": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "classification_custom_resnet34_finetune": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "lungs_custom_unet32_finetune": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "lesions_custom_unet32_finetune": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "classification_small_cnn_confirm": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "classification_resnet18_confirm": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "classification_custom_resnet34_confirm": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": true
+    },
+    "original_classification": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": false
+    },
+    "original_lungs": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": false
+    },
+    "original_lesions": {
+      "metrics_recomputed": true,
+      "counts_and_labels_verified": true,
+      "checkpoints_verified": false
+    }
+  },
+  "selection_saved_before_test": true,
+  "status": "passed"
+}

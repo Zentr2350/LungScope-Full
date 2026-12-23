@@ -1,0 +1,47 @@
+lungs 0
+lungs 5000
+lungs 10000
+lungs 15000
+lungs 20000
+lungs 25000
+lungs 30000
+lungs {'Test': 6788, 'Val': 5416, 'Train': 21714}
+lesions 0
+lesions 5000
+lesions {'Test': 1166, 'Val': 931, 'Train': 3727}
+{
+  "lungs": {
+    "Train": {
+      "COVID-19": 7657,
+      "Non-COVID": 7208,
+      "Normal": 6849
+    },
+    "Val": {
+      "COVID-19": 1902,
+      "Non-COVID": 1802,
+      "Normal": 1712
+    },
+    "Test": {
+      "COVID-19": 2395,
+      "Non-COVID": 2253,
+      "Normal": 2140
+    }
+  },
+  "lesions": {
+    "Train": {
+      "COVID-19": 1863,
+      "Non-COVID": 932,
+      "Normal": 932
+    },
+    "Val": {
+      "COVID-19": 465,
+      "Non-COVID": 233,
+      "Normal": 233
+    },
+    "Test": {
+      "COVID-19": 583,
+      "Non-COVID": 292,
+      "Normal": 291
+    }
+  }
+}

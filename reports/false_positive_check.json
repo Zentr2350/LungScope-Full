@@ -1,0 +1,7 @@
+{
+  "empty_references": 583,
+  "nonempty_predictions": 470,
+  "frequency": 0.8061749571183533,
+  "mean_area": 4077.989708404803,
+  "source": "experiments/original_lesions/test_predictions.csv"
+}

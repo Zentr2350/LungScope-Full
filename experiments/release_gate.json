@@ -1,0 +1,5 @@
+{
+  "policy": "The choice in selection.json remains based only on Val. As requested, replacement is released only if its Test primary metric exceeds the original checkpoint's result; classification accuracy must not fall. Otherwise retain the original. Do not select another candidate based on Test.",
+  "reason": "User explicitly requests using newly trained weights only when results improve",
+  "declared_before_test_evaluation": true
+}

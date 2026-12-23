@@ -1,0 +1,5 @@
+{
+  "source": "User clarification in chat",
+  "statement": "Используемые в приложении исходные модели обучались на тех же исходных наборах данных, что и остальные сравниваемые модели.",
+  "scope": "Common source datasets; does not establish identical historical splits or patient independence."
+}

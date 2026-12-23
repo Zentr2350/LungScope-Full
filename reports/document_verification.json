@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "figures": 23,
+  "captioned_tables": 17,
+  "logical_tables": 18,
+  "native_equations": 6,
+  "renderers": {
+    "PDF": {
+      "pages": 63,
+      "main_pages": 30,
+      "appendix_a_page": 31,
+      "sha256": "fe0f7ad13a9873a6de6794172e4f603de6ae0fc6df8fc10ade5f415981b1c419"
+    },
+    "Word": {
+      "pages": 63,
+      "main_pages": 30,
+      "appendix_a_page": 31,
+      "sha256": "fe0f7ad13a9873a6de6794172e4f603de6ae0fc6df8fc10ade5f415981b1c419"
+    }
+  },
+  "docx_sha256": "6734fed2cf3a89b5168a4a5dbbc8f03dc544891e7071d67f36d1f9b75594d9d3",
+  "visual_review": "All rendered pages inspected; diagrams and dense tables reviewed at enlarged scale.",
+  "scope": "Document structure, references, metrics, page range and rendering. ML checks are separate reports."
+}

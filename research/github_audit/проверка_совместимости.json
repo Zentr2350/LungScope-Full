@@ -1,0 +1,61 @@
+{
+  "commit": "2579952acc66b50040d2c0605b3864f87a26dc5c",
+  "classifier": {
+    "strict_load": true,
+    "max_abs_difference": 0.0,
+    "parameters": 21279939,
+    "trainer": {
+      "epoch_length": 209,
+      "max_epochs": 100,
+      "iteration": 10032
+    },
+    "batch_size_in_script": 128,
+    "split_in_training_script": [
+      0.99,
+      0.01
+    ],
+    "split_in_normalization_script": [
+      0.8,
+      0.2
+    ],
+    "epoch_length_if_27000": 209
+  },
+  "segmentation": {
+    "lung_eval": {
+      "strict_load": true,
+      "max_abs_difference": 0.0,
+      "parameters": 7762465
+    },
+    "lungs": {
+      "strict_load": true,
+      "max_abs_difference": 0.0,
+      "parameters": 7762465
+    },
+    "lesions": {
+      "strict_load": true,
+      "max_abs_difference": 0.0,
+      "parameters": 7762465
+    }
+  },
+  "files": {
+    "main.py": "6512436a29ea735a3541a99e6f21a2e9fc25eca9ad9ae3e42edffbf4698b61e7",
+    "main.ui": "6bf8216dd2422f3149db29b6b88fdaf1201838438710b56d6d0cf9f2b5ac212a",
+    "model.py": "4d4cf1cf678072cc4bdbdd56519d6b81eafe5863a10e603eecf54e03f0b2338e",
+    "normalization parameters.py": "57c0236c2b4863a384e49079a39dd62f7315322652626dcae00447433dabbfe0",
+    "preprocessing test.py": "d9a4922e3e805fa23102f39f0c78126c2be6bbafc8d28615e266a7fd8aea7dc9",
+    "preprocessing train.py": "49face7ee475f0118cb4b3838d5d793bf86e21f2e3d8ebbfad51c9efd12124f1",
+    "preprocessing unet.py": "0637a7a27022528989ad7a50309ad58f3ea42fe712a083e7f37c3a0403e82610",
+    "README.md": "4d77fd2349f654150e9a36d40e5df8846a452599badae59a6b662f95098b1eed",
+    "unet train+eval.py": "95ceee9fc0067626478a1069a732380f158a1c80a00e710a426099d7b98e0c81",
+    "unet.py": "edb873ca239dc0094af1cdec67178c3404a8ee56990dba989a91bacba10e0f1b",
+    "unet_covid.py": "95360c03b9743ce62640f949c66fdc5d991670f8a69b1d441df9879d6eefcb0e",
+    "unet_masks.py": "3f1da13671830852fa84cb0f72538da8db8d9fc1055705ec899f1204686a3fea",
+    "метрики модели.py": "2521d4bd6654fad23af058c64c4a763663c495b2089b0678336d8ae3273c4159",
+    "модель_с_обучением.py": "9797154144ae552a5aa86ea4076a34291b510fc8851d0897e55e99022bab12e3"
+  },
+  "weights": {
+    "checkpointUnetCovid_49.pt": "23db08d8d7c4bad414fe4dd511e44574335bc893d6b27c02f1b1f4bc6c233266",
+    "checkpointUnet_39.pt": "abad7e5d819f4d208297322c5b2274e14e5da3e7c479c450fe483fa1622e23d0",
+    "checkpoint_248.pt": "a9d2427b018dc3aa48a1da07793f3b0233bdd31a571ea4b2eeee9c360b523f87"
+  }
+}

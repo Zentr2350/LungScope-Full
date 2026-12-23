@@ -1,0 +1,26 @@
+RUN -m training.train --task classification --model small_cnn --name classification_small_cnn_confirm --epochs 32 --batch-size 64 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name classification_small_cnn_confirm --split Val --device cuda
+RUN -m training.train --task classification --model resnet18 --name classification_resnet18_confirm --epochs 32 --batch-size 64 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name classification_resnet18_confirm --split Val --device cuda
+RUN -m training.train --task classification --model custom_resnet34 --name classification_custom_resnet34_confirm --epochs 32 --batch-size 64 --lr 0.001 --seed 42 --device cuda
+RUN -m training.evaluate --name classification_custom_resnet34_confirm --split Val --device cuda
+RUN -m training.select
+RUN -m training.evaluate --name classification_small_cnn --split Test --device cuda
+RUN -m training.evaluate --name classification_resnet18 --split Test --device cuda
+RUN -m training.evaluate --name classification_custom_resnet34 --split Test --device cuda
+RUN -m training.evaluate --name lungs_encoder_decoder16 --split Test --device cuda
+RUN -m training.evaluate --name lungs_unet16 --split Test --device cuda
+RUN -m training.evaluate --name lungs_custom_unet32 --split Test --device cuda
+RUN -m training.evaluate --name lesions_encoder_decoder16 --split Test --device cuda
+RUN -m training.evaluate --name lesions_unet16 --split Test --device cuda
+RUN -m training.evaluate --name lesions_custom_unet32 --split Test --device cuda
+RUN -m training.evaluate --name classification_custom_resnet34_finetune --split Test --device cuda
+RUN -m training.evaluate --name lungs_custom_unet32_finetune --split Test --device cuda
+RUN -m training.evaluate --name lesions_custom_unet32_finetune --split Test --device cuda
+RUN -m training.evaluate --name classification_small_cnn_confirm --split Test --device cuda
+RUN -m training.evaluate --name classification_resnet18_confirm --split Test --device cuda
+RUN -m training.evaluate --name classification_custom_resnet34_confirm --split Test --device cuda
+RUN -m training.evaluate --name original_classification --original-task classification --split Test --device cuda
+RUN -m training.evaluate --name original_lungs --original-task lungs --split Test --device cuda
+RUN -m training.evaluate --name original_lesions --original-task lesions --split Test --device cuda
+EXTENDED STUDY COMPLETE

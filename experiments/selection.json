@@ -1,0 +1,130 @@
+{
+  "protocol_sha256": "89b7dda8b129cf72b90ba40aea34cf6a558ac0fdfc6718e25948117af4e47866",
+  "selection_split": "Val",
+  "tasks": {
+    "classification": {
+      "metric": "macro_f1",
+      "original_metric": 0.9480866020785399,
+      "selected": "original_classification",
+      "changed": false,
+      "candidates": [
+        {
+          "name": "classification_custom_resnet34_finetune",
+          "metric": 0.9563971142019939,
+          "improvement": 0.008310512123454017,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "3efb67ccc1588308198664cfd984f689fc41d6d84e56d95327a3c101de3e0f1b"
+        },
+        {
+          "name": "classification_resnet18_confirm",
+          "metric": 0.9280736367335862,
+          "improvement": -0.02001296534495367,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "a441900572a91e9265517079a948a7067b11496b5d6e5398a92a587b541e0887"
+        },
+        {
+          "name": "classification_custom_resnet34_confirm",
+          "metric": 0.9263580743723473,
+          "improvement": -0.021728527706192602,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "cae29b930ecf25bf557deb88245d6364c11dd658f15aa2be3e506c7a24f792cd"
+        },
+        {
+          "name": "classification_small_cnn_confirm",
+          "metric": 0.9066071689192011,
+          "improvement": -0.041479433159338774,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "d53672ce4faafb6e5c473ca6a391eae8071ac9b79810d9f826d09011a020f081"
+        }
+      ],
+      "original_checkpoint_sha256": "a9d2427b018dc3aa48a1da07793f3b0233bdd31a571ea4b2eeee9c360b523f87"
+    },
+    "lungs": {
+      "metric": "dice",
+      "original_metric": 0.9830766586659222,
+      "selected": "original_lungs",
+      "changed": false,
+      "candidates": [
+        {
+          "name": "lungs_custom_unet32_finetune",
+          "metric": 0.9826282648664231,
+          "improvement": -0.00044839379949912495,
+          "guard_passed": true,
+          "eligible": false,
+          "checkpoint_sha256": "2d9c5048b09a5cd726ecf008beb55371ff74f15483131c940a0561caa7228f50"
+        },
+        {
+          "name": "lungs_custom_unet32",
+          "metric": 0.9773790448493029,
+          "improvement": -0.0056976138166192625,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "c7115789066cb25cc6bf249a282fa950fe382c11feb9cfd884d9854bd7cbaaa5"
+        },
+        {
+          "name": "lungs_unet16",
+          "metric": 0.9769366639331811,
+          "improvement": -0.006139994732741072,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "33d5bd8e0e85675dc9e2a3e4f336bdc3537e49b9403535f2c2df9ca3639bc84f"
+        },
+        {
+          "name": "lungs_encoder_decoder16",
+          "metric": 0.9760173970764183,
+          "improvement": -0.0070592615895038735,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "fc94f33e7b1a241c6048918473bd0a07726e2991d5db2f292c383ba5259ee913"
+        }
+      ],
+      "original_checkpoint_sha256": "abad7e5d819f4d208297322c5b2274e14e5da3e7c479c450fe483fa1622e23d0"
+    },
+    "lesions": {
+      "metric": "positive_dice",
+      "original_metric": 0.8290541414465011,
+      "selected": "original_lesions",
+      "changed": false,
+      "candidates": [
+        {
+          "name": "lesions_custom_unet32_finetune",
+          "metric": 0.820302122458462,
+          "improvement": -0.008752018988039123,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "790fc9ba8454db20d5f819ccd80e139d98eac778c0753c280df33e623fd55450"
+        },
+        {
+          "name": "lesions_unet16",
+          "metric": 0.7374736217860253,
+          "improvement": -0.09158051966047587,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "38c34fdf3b3c946d9677004395b7e19e8593ea19c37f0541908b9c1cbcbc7c67"
+        },
+        {
+          "name": "lesions_encoder_decoder16",
+          "metric": 0.6736745457553941,
+          "improvement": -0.15537959569110704,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "abe4d838f5cad390e1ec326226de95ad0b2abdcca050b61cd1f8bd70a663d0fe"
+        },
+        {
+          "name": "lesions_custom_unet32",
+          "metric": 0.6612615647422959,
+          "improvement": -0.16779257670420522,
+          "guard_passed": false,
+          "eligible": false,
+          "checkpoint_sha256": "86b23d3676765b9e70d20368d5912efbfcd463c3ccc03dc327c47620a3497c84"
+        }
+      ],
+      "original_checkpoint_sha256": "23db08d8d7c4bad414fe4dd511e44574335bc893d6b27c02f1b1f4bc6c233266"
+    }
+  },
+  "extension_sha256": "1b7d5e0a2644261aa03aad236854c35e43945483f5252044046266d69f767ae4"
+}

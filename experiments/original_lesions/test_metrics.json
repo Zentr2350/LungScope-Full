@@ -1,0 +1,20 @@
+{
+  "n": 1166,
+  "dice": 0.5066643781533532,
+  "iou": 0.4621959636729164,
+  "empty_reference_count": 583,
+  "mask_threshold": 0.5,
+  "positive_dice": 0.8195037134250597,
+  "positive_iou": 0.730566884464186,
+  "positive_count": 583,
+  "empty_reference_mean_predicted_pixels": 4077.989708404803,
+  "loss": 0.5403587347851814,
+  "split": "Test",
+  "task": "lesions",
+  "checkpoint_sha256": "23db08d8d7c4bad414fe4dd511e44574335bc893d6b27c02f1b1f4bc6c233266",
+  "config": {
+    "model": "original_lesions",
+    "initialization": "provided checkpoint; original split indices unavailable"
+  },
+  "note": "Public partition; patient independence of legacy checkpoints is not established"
+}

@@ -1,0 +1,31 @@
+{
+  "python": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\.venv\\Scripts\\python.exe",
+  "device_setting": "cpu",
+  "fresh_production_startup": true,
+  "two_gui_analyses": [
+    {
+      "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_0_img_1.png",
+      "class_index": 0,
+      "class_code": "Normal",
+      "class_name": "Без целевых патологий",
+      "elapsed_seconds": 2.305,
+      "device": "cpu",
+      "highlighted_area_percent": null,
+      "mask_threshold": 0.5,
+      "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+    },
+    {
+      "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_2_img_12.png",
+      "class_index": 1,
+      "class_code": "Non-COVID",
+      "class_name": "Пневмония · Non-COVID",
+      "elapsed_seconds": 0.235,
+      "device": "cpu",
+      "highlighted_area_percent": null,
+      "mask_threshold": 0.5,
+      "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+    }
+  ],
+  "export": true,
+  "zoom_pan_fullscreen_escape": true
+}

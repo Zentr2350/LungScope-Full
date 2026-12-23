@@ -1,0 +1,11 @@
+{
+  "source": "C:\\Users\\Mitya\\Documents\\Codex\\2026-11-18\\new-chat-2\\outputs\\LungScope\\data\\samples\\class_2_img_12.png",
+  "class_index": 1,
+  "class_code": "Non-COVID",
+  "class_name": "Пневмония · Non-COVID",
+  "elapsed_seconds": 0.212,
+  "device": "cpu",
+  "highlighted_area_percent": null,
+  "mask_threshold": 0.5,
+  "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+}

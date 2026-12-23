@@ -1,0 +1,54 @@
+{
+  "model": "classification_active.pt",
+  "schema_version": 3,
+  "models": {
+    "classification": {
+      "file": "classification_active.pt",
+      "sha256": "d3f788be310937764e05a0c81ab0b98bd81069cd19eef2bd4d20cbbf3ae55751",
+      "architecture": "original_classification",
+      "run": "original_classification",
+      "selected_on_val": "original_classification",
+      "release_gate_passed": true,
+      "source_checkpoint_sha256": "a9d2427b018dc3aa48a1da07793f3b0233bdd31a571ea4b2eeee9c360b523f87",
+      "export_max_abs_difference": 0.0,
+      "original_test_metric": 0.9518176450506438,
+      "candidate_test_metric": 0.9518176450506438,
+      "metric": "macro_f1"
+    },
+    "lungs": {
+      "file": "lungs_active.pt",
+      "sha256": "70b52e48dd227118cc102728101e5d53902a92a67e1e23555b475404124daa20",
+      "architecture": "original_lungs",
+      "run": "original_lungs",
+      "selected_on_val": "original_lungs",
+      "release_gate_passed": true,
+      "source_checkpoint_sha256": "abad7e5d819f4d208297322c5b2274e14e5da3e7c479c450fe483fa1622e23d0",
+      "export_max_abs_difference": 0.0,
+      "original_test_metric": 0.9829077123183566,
+      "candidate_test_metric": 0.9829077123183566,
+      "metric": "dice"
+    },
+    "lesions": {
+      "file": "lesions_active.pt",
+      "sha256": "aa64325c013e7e3b9c1f57674012389156d3b2c17b96e602d665a76937f2d735",
+      "architecture": "original_lesions",
+      "run": "original_lesions",
+      "selected_on_val": "original_lesions",
+      "release_gate_passed": true,
+      "source_checkpoint_sha256": "23db08d8d7c4bad414fe4dd511e44574335bc893d6b27c02f1b1f4bc6c233266",
+      "export_max_abs_difference": 0.0,
+      "original_test_metric": 0.8195037134250597,
+      "candidate_test_metric": 0.8195037134250597,
+      "metric": "positive_dice"
+    }
+  },
+  "source": "C:\\tmp\\tmpb5q8ifld\\covid_1579.png",
+  "class_index": 2,
+  "class_code": "COVID-19",
+  "class_name": "COVID-19",
+  "elapsed_seconds": 0.814,
+  "device": "cpu",
+  "highlighted_area_percent": 86.42,
+  "mask_threshold": 0.5,
+  "note": "Результат исследовательской модели. Площадь относится к двумерной маске."
+}

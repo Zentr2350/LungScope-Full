@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "runs": [
+    "classification_small_cnn",
+    "classification_resnet18",
+    "classification_custom_resnet34",
+    "lungs_encoder_decoder16",
+    "lungs_unet16",
+    "lungs_custom_unet32",
+    "lesions_encoder_decoder16",
+    "lesions_unet16",
+    "lesions_custom_unet32",
+    "classification_custom_resnet34_finetune",
+    "lungs_custom_unet32_finetune",
+    "lesions_custom_unet32_finetune",
+    "classification_small_cnn_confirm",
+    "classification_resnet18_confirm",
+    "classification_custom_resnet34_confirm"
+  ],
+  "protocol_sha256": "89b7dda8b129cf72b90ba40aea34cf6a558ac0fdfc6718e25948117af4e47866",
+  "extension_sha256": "1b7d5e0a2644261aa03aad236854c35e43945483f5252044046266d69f767ae4"
+}

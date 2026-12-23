@@ -1,0 +1,6 @@
+torch==2.10.0
+PyQt5==5.15.11
+PyQt5-Qt5==5.15.2
+numpy==2.2.6
+Pillow==12.3.0
+opencv-python==4.12.0.88
